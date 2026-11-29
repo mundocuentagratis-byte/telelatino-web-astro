@@ -1,19 +1,18 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-11-29T13:16:48.934895+00:00
+Fecha UTC: 2026-11-29T22:40:40.685736+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
+[movies] Saltado porque no es estreno 2026: Una joya de ciencia ficción del equipo de '2001: una odisea del espacio': La Tierra se ha quedado sin bosques y los árboles que quedan están en grandes cúpulas (2001)
+[movies] Saltado porque no es estreno 2026: Esta adaptación podría seguir los pasos de 'Harry Potter' y 'El señor de los anillos' y convertirse en la nueva gran saga de fantasía del cine (2025)
+[movies] Saltado porque no es estreno 2026: Si te gusta 'Dune', no te puedes perder esta joya oculta surrealista del mismo director (2016)
+[movies] Saltado noticia no apta para películas: "Decidí no hacerlo": Robin Williams se negó categóricamente a interpretar este tipo de papel
 [movies] Saltado porque no es estreno 2026: Fue uno de los personajes más importantes de X-Men, pero Marvel no le ha pedido volver en 'Vengadores 5': "Nunca. Jamás" (2027)
 [movies] Saltado noticia no apta para películas: 17 estrenos en Netflix: esta semana, la nueva adaptación de una de las novelas más célebres de la literatura y una comedia negra repleta de estrellas
 [movies] Saltado noticia no apta para películas: Leonardo DiCaprio ya ha visto 'La bola negra' y le ha encantado: "¿Cómo este tío es la primera vez que actúa?"
 [movies] Saltado porque no es estreno 2026: Incluso las salas de cine más grandes permanecieron en completo silencio ante la escena inicial de esta película de ciencia ficción (2002)
-[movies] Saltado noticia no apta para películas: 500.000 dólares por minuto: el actor mejor pagado de 'Harry Potter' solo aparece media hora en total durante toda la saga
-[movies] Saltado noticia no apta para películas: Hoy en TV: un 'thriller' de acción a lo 'John Wick' que siempre arrasa en televisión cuando se emite
 [movies] Saltado porque no es estreno 2026: 'Vengadores: Doomsday' rompe con una tendencia de Marvel: solo otras tres películas del UCM habían superado las dos horas y media (2025)
 [movies] Saltado noticia no apta para películas: La casa de Luis Zahera en la isla de Arosa: un porche de paredes rojas y vistas al mar donde poder refugiarse
 [movies] Saltado noticia no apta para películas: Keanu Reeves destronó a la película más taquillera de Marvel: El filme que se quedó con el top 1 después de 'Vengadores: Endgame'
-[movies] Saltado porque no es estreno 2026: Hoy en Netflix: Tom Holland y Robert Pattinson se enfrentan en uno de los mejores thrillers de los últimos 10 años (2020)
-[movies] Saltado noticia no apta para películas: Miguel Bernardeau: "[Los Javis] son gente muy valiosa. Son mis Federicos literalmente"
-[movies] Saltado noticia no apta para películas: Martin Scorsese acaba de cumplir 84 años, pero a los 35 estuvo a punto de morir: "Llegué a pesar unos 49 kilos. No fue solo a causa de los fármacos"
 [movies] Saltado noticia no apta para películas: Había ganado un Oscar y era actor de éxito, pero sintió el impulso de alistarse en el ejército: durante años estuvo sirviendo y también trabajando en Hollywood
 [movies] Saltado noticia no apta para películas: Las hijas de Michael J. Fox ya son mayores: la estrella de 'Regreso al Futuro' posa con sus gemelas y su hija menor en un evento
 [movies] Saltado noticia no apta para películas: Carys Douglas, hija de Michael Douglas: "Tener un padre mayor es un regalo enorme, sin embargo, a veces desearía que no tuviera 82 años"
@@ -21,22 +20,25 @@ Fecha UTC: 2026-11-29T13:16:48.934895+00:00
 [movies] Saltado noticia no apta para películas: Por qué Moisés Laguardia ha abandonado 'Pasapalabra': Este es el dinero que ha ganado tras 54 programas
 [movies] Saltado noticia no apta para películas: Isabel Díaz Ayuso vuelve a 'El Hormiguero': Pablo Motos desvela sus próximos invitados
 [movies] Saltado noticia no apta para películas: Martín Escolar es eliminado de 'Saber y ganar' a cinco entregas de ser centenario: Este es el dinero que se lleva por 95 programas
+[movies] Saltado noticia no apta para películas: Pilar Rubio, sobre el fracaso de 'Operación Triunfo' en Telecinco: "Se intentaba sacar adelante, pero era imposible cuando dos productores estaban boicoteando el programa"
 [movies] Saltado noticia no apta para películas: Samuel Chávez borró su participación en 'La isla de las tentaciones' y ahora es dueño de una franquicia especializada en açaí
 [movies] Saltado noticia no apta para películas: El famoso programa de reformas que acababa arruinando a sus participantes: "Muchas familias terminan vendiendo todo"
 [movies] Saltado noticia no apta para películas: Presentó el programa que cambió la televisión hace más de dos décadas, pero reniega de él: "Todavía se me juzga por ello"
 [movies] Saltado noticia no apta para películas: Patricia Ledesma, sobre lo que ganaba tras 'Gran Hermano' : "En 'Supervivientes' me pagaban 30.000 por semana y dije que no, porque en un 'Salsa rosa' me pagaban 24.000 por un día"
 [movies] Saltado noticia no apta para películas: Susana Díaz responde a Jordi Évole: "Yo soy del PSOE por encima de quien esté"
-[movies] Candidatos encontrados: 40 | Límite: 1
-[IA] Probando proveedor openai: Desposados
+[movies] Candidatos encontrados: 42 | Límite: 1
+[IA] Probando proveedor groq: La Pieta
+[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+[IA] Probando proveedor openai: La Pieta
 [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Desposados
+[IA] Probando proveedor mistral: La Pieta
 [IA] mistral falló (cuota): API error occurred: Status 402
 {"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Desposados
-[IA] cohere falló (error): Cohere error 404: {"id":"2507ed3d-ff97-44fd-bf7f-00192e2fe919","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Desposados
+[IA] Probando proveedor cohere: La Pieta
+[IA] cohere falló (error): Cohere error 404: {"id":"c051bf71-72eb-43b4-8601-d2e72c21a37d","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: La Pieta
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/desposados-el-dilema-de-cuatro-matrimonios-por-un-cura-falso-2026-11-29-dd3e19.md
+[OK] Publicado: src/content/blog/la-pieta-el-glaciar-que-nos-habla-de-su-propia-extincion-2026-11-29-7805fd.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
