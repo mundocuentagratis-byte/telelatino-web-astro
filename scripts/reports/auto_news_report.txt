@@ -1,12 +1,18 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-11-28T16:51:19.806708+00:00
+Fecha UTC: 2026-11-29T01:14:02.880426+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado noticia no apta para películas: La casa de Luis Zahera en la isla de Arosa: un porche de paredes rojas y vistas al mar donde poder refugiarse
+[movies] Saltado noticia no apta para películas: Leonardo DiCaprio ya ha visto 'La bola negra' y le ha encantado: "¿Cómo este tío es la primera vez que actúa?"
+[movies] Saltado porque no es estreno 2026: Incluso las salas de cine más grandes permanecieron en completo silencio ante la escena inicial de esta película de ciencia ficción (2002)
+[movies] Saltado noticia no apta para películas: 500.000 dólares por minuto: el actor mejor pagado de 'Harry Potter' solo aparece media hora en total durante toda la saga
+[movies] Saltado noticia no apta para películas: Hoy en TV: un 'thriller' de acción a lo 'John Wick' que siempre arrasa en televisión cuando se emite
+[movies] Saltado porque no es estreno 2026: 'Vengadores: Doomsday' rompe con una tendencia de Marvel: solo otras tres películas del UCM habían superado las dos horas y media (2025)
+[movies] Saltado porque no es estreno 2026: La casa de Luis Zahera en la isla de Arosa: un porche de paredes rojas y vistas al mar donde poder refugiarse (2020)
+[movies] Saltado noticia no apta para películas: Keanu Reeves destronó a la película más taquillera de Marvel: El filme que se quedó con el top 1 después de 'Vengadores: Endgame'
 [movies] Saltado porque no es estreno 2026: Hoy en Netflix: Tom Holland y Robert Pattinson se enfrentan en uno de los mejores thrillers de los últimos 10 años (2020)
-[movies] Saltado noticia no apta para películas: Miguel Bernardeau: "[Los Javis] son gente muy valiosa. Son mis Federicos literalmente"
-[movies] Saltado noticia no apta para películas: Hace 75 años dio sus primeros pasos en el cine y hoy es famoso en todo el mundo: ¿lo reconoces?
-[movies] Saltado noticia no apta para películas: El nuevo proyecto de Antonio Banderas es un cortijo del siglo XVIII en Antequera para celebrar tu boda de ensueño
+[movies] Saltado porque no es estreno 2026: Miguel Bernardeau: "[Los Javis] son gente muy valiosa. Son mis Federicos literalmente" (2020)
+[movies] Saltado noticia no apta para películas: Martin Scorsese acaba de cumplir 84 años, pero a los 35 estuvo a punto de morir: "Llegué a pesar unos 49 kilos. No fue solo a causa de los fármacos"
+[movies] Saltado noticia no apta para películas: Morgan Freeman, acusado de dejar a sus nietos pequeños al borde de la indigencia: "Le pedí 5.000 dólares. Recibí una respuesta de su asesor comercial en la que me decía que no podría ayudarme"
 [movies] Saltado noticia no apta para películas: Había ganado un Oscar y era actor de éxito, pero sintió el impulso de alistarse en el ejército: durante años estuvo sirviendo y también trabajando en Hollywood
 [movies] Saltado noticia no apta para películas: Carys Douglas, hija de Michael Douglas: "Tener un padre mayor es un regalo enorme, sin embargo, a veces desearía que no tuviera 82 años"
 [movies] Saltado noticia no apta para películas: Kirk Douglas, en 1973, sobre John Wayne: "No hemos estado de acuerdo en muchas cosas, pero me parece uno de los actores más profesionales con los que he trabajado"
@@ -14,19 +20,15 @@ Fecha UTC: 2026-11-28T16:51:19.806708+00:00
 [movies] Saltado noticia no apta para películas: Por qué Moisés Laguardia ha abandonado 'Pasapalabra': Este es el dinero que ha ganado tras 54 programas
 [movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
 [movies] Saltado noticia no apta para películas: Isabel Díaz Ayuso vuelve a 'El Hormiguero': Pablo Motos desvela sus próximos invitados
+[movies] Saltado noticia no apta para películas: Presentó el programa que cambió la televisión hace más de dos décadas, pero reniega de él: "Todavía se me juzga por ello"
+[movies] Saltado noticia no apta para películas: Patricia Ledesma, sobre lo que ganaba tras 'Gran Hermano' : "En 'Supervivientes' me pagaban 30.000 por semana y dije que no, porque en un 'Salsa rosa' me pagaban 24.000 por un día"
 [movies] Saltado noticia no apta para películas: Susana Díaz responde a Jordi Évole: "Yo soy del PSOE por encima de quien esté"
 [movies] Saltado noticia no apta para películas: Martín Escolar es eliminado de 'Saber y ganar' a cinco entregas de ser centenario: Este es el dinero que se lleva por 95 programas
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' anunció al primer salvado de la semana: Así queda la lista de nominados
-[movies] Saltado noticia no apta para películas: Silvia Abril, Manuel Carrasco y Jesús Vázquez serán los presentadores de las Campanadas 2026-2027 en RTVE
-[movies] Candidatos encontrados: 47 | Límite: 1
-[IA] Probando proveedor mistral: El pezón de Elena
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: El pezón de Elena
-[IA] cohere falló (error): Cohere error 404: {"id":"14349ff8-24a6-40a5-ba8f-19823d4060e7","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: El pezón de Elena
+[movies] Candidatos encontrados: 40 | Límite: 1
+[IA] Probando proveedor gemini: Kotodama, el camino del espejo
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/el-pezon-de-elena-un-intenso-viaje-dramatico-a-estrenarse-en-2026-2026-11-28-e615a8.md
+[OK] Publicado: src/content/blog/kotodama-el-camino-del-espejo-un-viaje-espiritual-de-japon-a-espana-2026-11-29-b0c8b7.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
