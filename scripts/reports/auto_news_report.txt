@@ -1,35 +1,30 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-11-30T21:19:10.050089+00:00
+Fecha UTC: 2026-12-01T15:58:11.485898+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado porque no es estreno 2026: Una joya de ciencia ficción del equipo de '2001: una odisea del espacio': La Tierra se ha quedado sin bosques y los árboles que quedan están en grandes cúpulas (2001)
-[movies] Saltado porque no es estreno 2026: Esta adaptación podría seguir los pasos de 'Harry Potter' y 'El señor de los anillos' y convertirse en la nueva gran saga de fantasía del cine (2025)
-[movies] Saltado porque no es estreno 2026: Si te gusta 'Dune', no te puedes perder esta joya oculta surrealista del mismo director (2016)
-[movies] Saltado noticia no apta para películas: "Decidí no hacerlo": Robin Williams se negó categóricamente a interpretar este tipo de papel
-[movies] Saltado porque no es estreno 2026: Fue uno de los personajes más importantes de X-Men, pero Marvel no le ha pedido volver en 'Vengadores 5': "Nunca. Jamás" (2027)
-[movies] Saltado noticia no apta para películas: 17 estrenos en Netflix: esta semana, la nueva adaptación de una de las novelas más célebres de la literatura y una comedia negra repleta de estrellas
-[movies] Saltado noticia no apta para películas: Leonardo DiCaprio ya ha visto 'La bola negra' y le ha encantado: "¿Cómo este tío es la primera vez que actúa?"
-[movies] Saltado porque no es estreno 2026: Incluso las salas de cine más grandes permanecieron en completo silencio ante la escena inicial de esta película de ciencia ficción (2002)
-[movies] Saltado porque no es estreno 2026: 'Vengadores: Doomsday' rompe con una tendencia de Marvel: solo otras tres películas del UCM habían superado las dos horas y media (2025)
-[movies] Saltado noticia no apta para películas: La casa de Luis Zahera en la isla de Arosa: un porche de paredes rojas y vistas al mar donde poder refugiarse
-[movies] Saltado noticia no apta para películas: Keanu Reeves destronó a la película más taquillera de Marvel: El filme que se quedó con el top 1 después de 'Vengadores: Endgame'
-[movies] Saltado noticia no apta para películas: Había ganado un Oscar y era actor de éxito, pero sintió el impulso de alistarse en el ejército: durante años estuvo sirviendo y también trabajando en Hollywood
+[movies] Saltado porque no es estreno 2026: Empezó en 'Narcos' y ahora a sus 34 años estrena una de las grandes películas del año: podría ser el siguiente gran latino de Hollywood (2015)
+[movies] Saltado noticia no apta para películas: Cuando Rey llama a Kylo "serpiente asesina" en 'Star Wars' no es una casualidad: hay toda una subtrama detrás
+[movies] Saltado porque no es estreno 2026: Aparece solo un segundo en 'El Señor de los Anillos': una leyenda dentro de la saga que es difícil reconocer (2003)
+[movies] Saltado noticia no apta para películas: 43 estrenos en diciembre de 2026 Netflix: Este mes la nueva película de David Fincher y la nueva versión de un clásico de la literatura
+[movies] Saltado noticia no apta para películas: Es una de las mejores películas del siglo XXI, inspiró a ‘La bola negra’ y dura tan sólo 88 minutos
 [movies] Saltado noticia no apta para películas: Las hijas de Michael J. Fox ya son mayores: la estrella de 'Regreso al Futuro' posa con sus gemelas y su hija menor en un evento
-[movies] Saltado noticia no apta para películas: Carys Douglas, hija de Michael Douglas: "Tener un padre mayor es un regalo enorme, sin embargo, a veces desearía que no tuviera 82 años"
-[movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
-[movies] Saltado noticia no apta para películas: Por qué Moisés Laguardia ha abandonado 'Pasapalabra': Este es el dinero que ha ganado tras 54 programas
-[movies] Saltado noticia no apta para películas: Isabel Díaz Ayuso vuelve a 'El Hormiguero': Pablo Motos desvela sus próximos invitados
-[movies] Saltado noticia no apta para películas: Martín Escolar es eliminado de 'Saber y ganar' a cinco entregas de ser centenario: Este es el dinero que se lleva por 95 programas
+[movies] Saltado porque no es estreno 2026: Hoy en Netflix: Tom Holland y Robert Pattinson se enfrentan en uno de los mejores thrillers de los últimos 10 años (2020)
+[movies] Saltado noticia no apta para películas: Había ganado un Oscar y era actor de éxito, pero sintió el impulso de alistarse en el ejército: durante años estuvo sirviendo y también trabajando en Hollywood
 [movies] Saltado noticia no apta para películas: Pilar Rubio, sobre el fracaso de 'Operación Triunfo' en Telecinco: "Se intentaba sacar adelante, pero era imposible cuando dos productores estaban boicoteando el programa"
+[movies] Saltado noticia no apta para películas: Por qué Moisés Laguardia ha abandonado 'Pasapalabra': Este es el dinero que ha ganado tras 54 programas
+[movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
+[movies] Saltado noticia no apta para películas: Isabel Díaz Ayuso vuelve a 'El Hormiguero': Pablo Motos desvela sus próximos invitados
+[movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
+[movies] Saltado noticia no apta para películas: David Broncano ironiza sobre el futuro de 'La Revuelta': "RTVE es independiente del Gobierno, como se va a ver en los próximos meses"
 [movies] Saltado noticia no apta para películas: Samuel Chávez borró su participación en 'La isla de las tentaciones' y ahora es dueño de una franquicia especializada en açaí
 [movies] Saltado noticia no apta para películas: El famoso programa de reformas que acababa arruinando a sus participantes: "Muchas familias terminan vendiendo todo"
 [movies] Saltado noticia no apta para películas: Presentó el programa que cambió la televisión hace más de dos décadas, pero reniega de él: "Todavía se me juzga por ello"
-[movies] Saltado noticia no apta para películas: Patricia Ledesma, sobre lo que ganaba tras 'Gran Hermano' : "En 'Supervivientes' me pagaban 30.000 por semana y dije que no, porque en un 'Salsa rosa' me pagaban 24.000 por un día"
-[movies] Saltado noticia no apta para películas: Susana Díaz responde a Jordi Évole: "Yo soy del PSOE por encima de quien esté"
-[movies] Candidatos encontrados: 42 | Límite: 1
-[IA] Probando proveedor gemini: La gran fiesta del cine
+[movies] Candidatos encontrados: 47 | Límite: 1
+[IA] Probando proveedor cohere: La libertad doble
+[IA] cohere falló (error): Cohere error 404: {"id":"aa66799d-a77d-4a27-b264-ee91464fb7c8","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: La libertad doble
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/la-gran-fiesta-del-cine-un-encuentro-reflexivo-y-rompedor-2026-11-30-f11b84.md
+[OK] Publicado: src/content/blog/la-libertad-doble-el-regreso-de-lisandro-alonso-a-la-pampa-2026-12-01-bec9ea.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
