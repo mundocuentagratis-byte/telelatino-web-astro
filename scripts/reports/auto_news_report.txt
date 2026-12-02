@@ -1,12 +1,16 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-01T15:58:11.485898+00:00
+Fecha UTC: 2026-12-02T13:49:45.987386+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado porque no es estreno 2026: Empezó en 'Narcos' y ahora a sus 34 años estrena una de las grandes películas del año: podría ser el siguiente gran latino de Hollywood (2015)
-[movies] Saltado noticia no apta para películas: Cuando Rey llama a Kylo "serpiente asesina" en 'Star Wars' no es una casualidad: hay toda una subtrama detrás
-[movies] Saltado porque no es estreno 2026: Aparece solo un segundo en 'El Señor de los Anillos': una leyenda dentro de la saga que es difícil reconocer (2003)
-[movies] Saltado noticia no apta para películas: 43 estrenos en diciembre de 2026 Netflix: Este mes la nueva película de David Fincher y la nueva versión de un clásico de la literatura
-[movies] Saltado noticia no apta para películas: Es una de las mejores películas del siglo XXI, inspiró a ‘La bola negra’ y dura tan sólo 88 minutos
+[movies] Saltado noticia no apta para películas: Este wéstern es muy diferente a todos los demás: ‘Trinidad’ es irreverente y está protagonizado por mujeres
+[movies] Saltado noticia no apta para películas: “No hemos hecho la secuela para ganar otro Oscar”: El equipo técnico de 'Godzilla Minus Zero' explica los nuevos retos de la secuela
+[movies] Saltado noticia no apta para películas: Pablo Chiapella (50 años): "Antes de dormir me tomo una cucharada sopera de aceite. Me beneficia en el tránsito intestinal y ayuda a hacer mejor digestión"
+[movies] Saltado porque no es estreno 2026: Santa Claus "se ha lanzado a una especie de cruzada violenta" en 'Noche de paz 2': una propuesta con espíritu navideño y mucha acción (2022)
+[movies] Saltado porque no es estreno 2026: "¿Estaba drogada cuando acepté hacer esto?": Halle Berry lleva 30 años arrepintiéndose de haber participado en este thriller (2022)
+[movies] Saltado porque no es estreno 2026: Después de 'Vengadores: Doomsday' no hay más películas de Marvel hasta 'Secret Wars': La razón es un 'spoiler' (2018)
+[movies] Saltado noticia no apta para películas: Ethan Wayne, hijo de John Wayne, sobre que quiten el nombre de su padre al aeropuerto de Orange: "Nuestra familia seguirá celebrando su vida"
+[movies] Saltado noticia no apta para películas: 'Star Wars' busca una nueva esperanza en el cine con 'Starfighter', la película protagonizada por Ryan Gosling
+[movies] Saltado noticia no apta para películas: Muere Michael Caine, ganador del Oscar por 'Hannah y sus hermanas', a los 93 años
 [movies] Saltado noticia no apta para películas: Las hijas de Michael J. Fox ya son mayores: la estrella de 'Regreso al Futuro' posa con sus gemelas y su hija menor en un evento
 [movies] Saltado porque no es estreno 2026: Hoy en Netflix: Tom Holland y Robert Pattinson se enfrentan en uno de los mejores thrillers de los últimos 10 años (2020)
 [movies] Saltado noticia no apta para películas: Había ganado un Oscar y era actor de éxito, pero sintió el impulso de alistarse en el ejército: durante años estuvo sirviendo y también trabajando en Hollywood
@@ -19,12 +23,15 @@ Fecha UTC: 2026-12-01T15:58:11.485898+00:00
 [movies] Saltado noticia no apta para películas: Samuel Chávez borró su participación en 'La isla de las tentaciones' y ahora es dueño de una franquicia especializada en açaí
 [movies] Saltado noticia no apta para películas: El famoso programa de reformas que acababa arruinando a sus participantes: "Muchas familias terminan vendiendo todo"
 [movies] Saltado noticia no apta para películas: Presentó el programa que cambió la televisión hace más de dos décadas, pero reniega de él: "Todavía se me juzga por ello"
-[movies] Candidatos encontrados: 47 | Límite: 1
-[IA] Probando proveedor cohere: La libertad doble
-[IA] cohere falló (error): Cohere error 404: {"id":"aa66799d-a77d-4a27-b264-ee91464fb7c8","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: La libertad doble
+[movies] Candidatos encontrados: 44 | Límite: 1
+[IA] Probando proveedor mistral: Censurada
+[IA] mistral falló (cuota): API error occurred: Status 402
+{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
+[IA] Probando proveedor cohere: Censurada
+[IA] cohere falló (error): Cohere error 404: {"id":"339bc63c-9dd7-4b4e-b31c-cd6bae1bf79b","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: Censurada
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/la-libertad-doble-el-regreso-de-lisandro-alonso-a-la-pampa-2026-12-01-bec9ea.md
+[OK] Publicado: src/content/blog/censurada-la-nueva-pelicula-dramatica-sobre-la-espana-de-1969-2026-12-02-3d3718.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
