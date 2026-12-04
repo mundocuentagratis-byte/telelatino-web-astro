@@ -1,41 +1,41 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-03T18:04:39.971014+00:00
+Fecha UTC: 2026-12-04T10:14:45.245517+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
 [movies] Saltado noticia no apta para películas: Este wéstern es muy diferente a todos los demás: ‘Trinidad’ es irreverente y está protagonizado por mujeres
+[movies] Saltado noticia no apta para películas: 'Maquina de guerra' de Alan Ritchson ya no es la película más exitosa de Netflix en lo que va de 2026: La ganadora ha sido vista más de 144 millones de veces
+[movies] Saltado porque no es estreno 2026: “Merece la pena verla”, “Pedazo de peliculón”: Con una calificación de 3,9 sobre 5, es la mejor película de guerra de 2023 y le negaron un estreno en cines (2023)
+[movies] Saltado porque no es estreno 2026: Solo Tom Cruise podría llegar en helicóptero a un rodaje y acabar de cámara en una película con la que no tiene nada que ver. El director de 'Star Wars: Starfighter' aún no se lo explica (2027)
+[movies] Saltado noticia no apta para películas: Eva Mendes sobre estar casada con Ryan Gosling siendo cubana: "Tiene un cubanazo que no puedo explicar"
+[movies] Saltado noticia no apta para películas: Pedro Pascal no sabe cómo termina 'Vengadores: Doomsday': "Por eso no están preocupados: porque no lo sabemos"
 [movies] Saltado porque no es estreno 2026: Solo un mes después de 'Dune. Parte tres', Robert Pattinson estrena su nueva película en Netflix: un thriller de atracos antes de ser James Bond (2027)
+[movies] Saltado noticia no apta para películas: Tres años después del Barbenheimer, los cines españoles se preparan para el Dunesday: "Debemos encontrar el equilibrio para dar cabida al resto de estrenos"
 [movies] Saltado noticia no apta para películas: Patricia Conde ('Desposados'): "Si la comedia no está representada en el cine, entonces como sociedad estaríamos muertos"
 [movies] Saltado noticia no apta para películas: En 1955, anunció el mundo que iba a formar su propia productora: siguiendo el ejemplo de muchas mujeres plantó cara a Hollywood
 [movies] Saltado noticia no apta para películas: "Pensé que iba a salir un churro que te cagas": así es 'Trinidad', el wéstern irreverente con Karla Sofía Gascón que rompe todas las reglas
-[movies] Saltado noticia no apta para películas: Una vez incluso estuvo prohibida: una de las mejores películas de terror de todos los tiempos tendrá un 'remake' con dos populares actores
-[movies] Saltado noticia no apta para películas: Carmen Machi (63 años), cuando era niña con sus hermanos: "A veces hacía recogidas del Oscar con los trofeos de mus de mi padre"
-[movies] Saltado noticia no apta para películas: El equipo de 'La bola negra' reacciona al resultado en España: "Tenemos que estar preparados para luchar y no dar por sentados nuestros derechos"
-[movies] Saltado noticia no apta para películas: Karla Sofía Gascón, sobre su polémica antes de los Oscar: “No querían que yo ganara el premio ni que pudiera decir algo que les incomodara”
 [movies] Saltado noticia no apta para películas: Las hijas de Michael J. Fox ya son mayores: la estrella de 'Regreso al Futuro' posa con sus gemelas y su hija menor en un evento
 [movies] Saltado porque no es estreno 2026: Hoy en Netflix: Tom Holland y Robert Pattinson se enfrentan en uno de los mejores thrillers de los últimos 10 años (2020)
 [movies] Saltado noticia no apta para películas: Había ganado un Oscar y era actor de éxito, pero sintió el impulso de alistarse en el ejército: durante años estuvo sirviendo y también trabajando en Hollywood
-[movies] Saltado noticia no apta para películas: Pilar Rubio, sobre el fracaso de 'Operación Triunfo' en Telecinco: "Se intentaba sacar adelante, pero era imposible cuando dos productores estaban boicoteando el programa"
-[movies] Saltado noticia no apta para películas: Por qué Moisés Laguardia ha abandonado 'Pasapalabra': Este es el dinero que ha ganado tras 54 programas
-[movies] Saltado noticia no apta para películas: Isabel Díaz Ayuso vuelve a 'El Hormiguero': Pablo Motos desvela sus próximos invitados
 [movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
 [movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
+[movies] Saltado noticia no apta para películas: Pilar Rubio, sobre el fracaso de 'Operación Triunfo' en Telecinco: "Se intentaba sacar adelante, pero era imposible cuando dos productores estaban boicoteando el programa"
+[movies] Saltado noticia no apta para películas: Isabel Díaz Ayuso vuelve a 'El Hormiguero': Pablo Motos desvela sus próximos invitados
 [movies] Saltado noticia no apta para películas: David Broncano ironiza sobre el futuro de 'La Revuelta': "RTVE es independiente del Gobierno, como se va a ver en los próximos meses"
 [movies] Saltado noticia no apta para películas: Samuel Chávez borró su participación en 'La isla de las tentaciones' y ahora es dueño de una franquicia especializada en açaí
 [movies] Saltado noticia no apta para películas: El famoso programa de reformas que acababa arruinando a sus participantes: "Muchas familias terminan vendiendo todo"
 [movies] Saltado noticia no apta para películas: Presentó el programa que cambió la televisión hace más de dos décadas, pero reniega de él: "Todavía se me juzga por ello"
-[movies] Candidatos encontrados: 42 | Límite: 1
-[IA] Probando proveedor groq: Los cangrejos
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Los cangrejos
+[movies] Candidatos encontrados: 41 | Límite: 1
+[movies] Saltado por tema bloqueado: Mailin
+[IA] Probando proveedor openai: NMIXX 1st World Tour (Episode 1: Zero Frontier)
 [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Los cangrejos
+[IA] Probando proveedor mistral: NMIXX 1st World Tour (Episode 1: Zero Frontier)
 [IA] mistral falló (cuota): API error occurred: Status 402
 {"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Los cangrejos
-[IA] cohere falló (error): Cohere error 404: {"id":"90d5ae20-ae0c-4f7d-a73c-0d1dc259ca94","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Los cangrejos
+[IA] Probando proveedor cohere: NMIXX 1st World Tour (Episode 1: Zero Frontier)
+[IA] cohere falló (error): Cohere error 404: {"id":"4959d06c-8bde-425a-9070-c16a022fd221","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: NMIXX 1st World Tour (Episode 1: Zero Frontier)
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/los-cangrejos-fecha-de-estreno-y-detalles-del-documental-2026-12-03-b3c3bc.md
+[OK] Publicado: src/content/blog/nmixx-1st-world-tour-llega-a-los-cines-la-pelicula-del-concierto-2026-12-04-8ea933.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
