@@ -1,12 +1,14 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-05T17:07:46.824689+00:00
+Fecha UTC: 2026-12-06T01:39:19.478144+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado noticia no apta para películas: Los planes de Keanu Reeves (62 años) en Valencia junto a su pareja, Alexandra Grant (53)
+[movies] Saltado noticia no apta para películas: Este wéstern es muy diferente a todos los demás: ‘Trinidad’ es irreverente y está protagonizado por mujeres
+[movies] Saltado porque no es estreno 2026: "Recuerdo sentirme muy estúpido": Adrien Brody rechazó 'El Señor de los Anillos' y ese mismo año protagonizó una de las peores películas de su carrera (2001)
+[movies] Saltado noticia no apta para películas: Esta noche en tv: la mejor precuela posible de una de las sagas de ciencia ficción más grandes del cine
+[movies] Saltado noticia no apta para películas: En 1985 ganó un Oscar sin ser actor: 11 años después sería asesinado delante de su propia casa
 [movies] Saltado porque no es estreno 2026: Más de un año después, 'Demon Slayer: Kimetsu no Yaiba: La Fortaleza Infinita I' sigue haciendo historia (2027)
+[movies] Saltado noticia no apta para películas: Mientras otro actor le releva en televisión, Rupert Grint vuelve a ser Ron Wesley en febrero y así luce en su versión adulta
 [movies] Saltado noticia no apta para películas: La película Top 1 global de Netflix: la 11ª adaptación de una novela que sigue funcionando 195 años después de su lanzamiento
-[movies] Saltado noticia no apta para películas: Todos los que crecimos en los 90 soñamos con esta película, pero tuvimos que esperar 20 años: no decepcionó
-[movies] Saltado noticia no apta para películas: Arnold Schwarzenegger (79 años), sobre Alan Ritchson: "Si nos hubiéramos enfrentado cara a cara en tu mejor época y en la mía, fácilmente podrías haberme vencido"
 [movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
 [movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
 [movies] Saltado noticia no apta para películas: Pilar Rubio, sobre el fracaso de 'Operación Triunfo' en Telecinco: "Se intentaba sacar adelante, pero era imposible cuando dos productores estaban boicoteando el programa"
@@ -15,15 +17,10 @@ Fecha UTC: 2026-12-05T17:07:46.824689+00:00
 [movies] Saltado noticia no apta para películas: Por qué 'Los Comodones' no siguen en 'Saber y ganar': Este es el dinero que han acumulado Orestes Barbero, Nacho Mangut y Susana García
 [movies] Saltado noticia no apta para películas: Lolita Flores: "Vendía muchas exclusivas que me ayudaban a vivir y tenía que enseñar a mis hijos. Entonces no te das cuenta"
 [movies] Saltado noticia no apta para películas: David Broncano ironiza sobre el futuro de 'La Revuelta': "RTVE es independiente del Gobierno, como se va a ver en los próximos meses"
-[movies] Candidatos encontrados: 38 | Límite: 1
-[movies] Saltado por tema bloqueado: I Want Your Sex
-[YouTube] No se encontró tráiler confiable para La banda de Rafadan: Capadòcia
-[movies] Saltado porque no tiene tráiler confiable: La banda de Rafadan: Capadòcia
-[IA] Probando proveedor cohere: Momonsters. La película de Navidad
-[IA] cohere falló (cuota): Cohere error 404: {"id":"40308d0f-0e6b-4294-8bd2-41a6bf71ca19","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Momonsters. La película de Navidad
+[movies] Candidatos encontrados: 37 | Límite: 1
+[IA] Probando proveedor gemini: Primavera
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/momonsters-la-pelicula-de-navidad-fecha-y-detalles-del-estreno-2026-12-05-8ff33b.md
+[OK] Publicado: src/content/blog/primavera-la-pelicula-biografica-sobre-vivaldi-y-su-musica-2026-12-06-e7c38c.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
