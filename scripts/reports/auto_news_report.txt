@@ -1,37 +1,27 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-07T21:48:09.537622+00:00
+Fecha UTC: 2026-12-08T10:50:54.799498+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
+[movies] Saltado noticia no apta para películas: La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
+[movies] Saltado noticia no apta para películas: 46 semanas ininterrumpidas de rodaje y tomas repetidas hasta 95 veces: la extrema perfección de Stanley Kubrick
+[movies] Saltado noticia no apta para películas: Clint Eastwood: "Lo que me gusta hacer es lo que llamo un corte cruel... A Spielberg también le gusta hacer eso"
 [movies] Saltado porque no es estreno 2026: El camino al Oscar de 'La bola negra' parece claro tras las nominaciones Globos de Oro 2027: cuenta con siete nominaciones y está al nivel de 'La odisea' (2027)
 [movies] Saltado noticia no apta para películas: Hoy en Netflix: la mejor película de la plataforma de este año que muchos no saben ni que existe
+[movies] Saltado noticia no apta para películas: Con 5.109 nombres registrados, esta es la película con el mayor número de personas acreditadas
+[movies] Saltado noticia no apta para películas: Javier Bardem apenas era conocido cuando John Malkovich viajó a España para ficharle: "¡No puedo decir nada en inglés y me está dando este papel que ni siquiera puedo leer!"
 [movies] Saltado porque no es estreno 2026: Esta película épica de acción de 3,5 horas alcanzó cifras récord en su estreno en Netflix: al año siguiente estrenó su secuela con un éxito aún mayor (2017)
 [movies] Saltado noticia no apta para películas: "El peor actor en activo": Este director no tiene reparos en criticar sin piedad a la estrella de 'Matrix'
 [movies] Saltado porque no es estreno 2026: El barrio de Ferrol donde creció Javier Gutiérrez: "Fui un niño muy tímido y muy retraído. Había poco tiempo para disfrutar en la calle y mucho para estar encerrado en mi habitación" (2003)
-[movies] Saltado noticia no apta para películas: 14 películas navideñas de Netflix para disfrutar en familia o escapar de ella
-[movies] Saltado noticia no apta para películas: Gonzalo Montoya, sobre lo que se ganaba en 'Gran Hermano' hace 13 años: "Si llegabas al mes sumaba 1.200 euros"
+[movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
+[movies] Saltado noticia no apta para películas: El público dicta sentencia a 'La Mesa': El programa de Cristina Pardo en Antena 3 sorprende, pero repite un error muy común
 [movies] Saltado noticia no apta para películas: "Me ha arruinado": La concursante de 'Gran Hermano' a la que la vida le dio un vuelco tras su paso por el 'reality'
+[movies] Saltado noticia no apta para películas: Gonzalo Montoya, sobre lo que se ganaba en 'Gran Hermano' hace 13 años: "Si llegabas al mes sumaba 1.200 euros"
 [movies] Saltado noticia no apta para películas: Fue uno de los primeros presentadores de 'Club Disney' y lleva toda la vida en televisión, pero no nos hemos dado cuenta
 [movies] Saltado noticia no apta para películas: Por qué 'Los Comodones' no siguen en 'Saber y ganar': Este es el dinero que han acumulado Orestes Barbero, Nacho Mangut y Susana García
 [movies] Saltado noticia no apta para películas: Lolita Flores: "Vendía muchas exclusivas que me ayudaban a vivir y tenía que enseñar a mis hijos. Entonces no te das cuenta"
-[movies] Candidatos encontrados: 41 | Límite: 1
-[YouTube] No se encontró tráiler confiable para 7 películas donde una buena dirección evitó el desastre absoluto
-[movies] Saltado porque no tiene tráiler confiable: 7 películas donde una buena dirección evitó el desastre absoluto
-[YouTube] No se encontró tráiler confiable para Clint Eastwood: "Lo que me gusta hacer es lo que llamo un corte cruel... A Spielberg también le gusta hacer eso"
-[movies] Saltado porque no tiene tráiler confiable: Clint Eastwood: "Lo que me gusta hacer es lo que llamo un corte cruel... A Spielberg también le gusta hacer eso"
-[YouTube] No se encontró tráiler confiable para Con 5.109 nombres registrados, esta es la película con el mayor número de personas acreditadas
-[movies] Saltado porque no tiene tráiler confiable: Con 5.109 nombres registrados, esta es la película con el mayor número de personas acreditadas
-[YouTube] No se encontró tráiler confiable para El choque visual entre 'Dune 3' y 'Vengadores: Doomsday': el dinero no puede comprar la textura cinematográfica
-[movies] Saltado porque no tiene tráiler confiable: El choque visual entre 'Dune 3' y 'Vengadores: Doomsday': el dinero no puede comprar la textura cinematográfica
-[movies] Saltado por tema bloqueado: El famoso programa de reformas que acababa arruinando a sus participantes: "Muchas familias terminan vendiendo todo"
-[YouTube] No se encontró tráiler confiable para Javier Ambrossi sobre los Oscar: "Hay otros intereses, otras implicaciones sociales y políticas más importantes que un premio. Hice la película porque me salió del corazón"
-[movies] Saltado porque no tiene tráiler confiable: Javier Ambrossi sobre los Oscar: "Hay otros intereses, otras implicaciones sociales y políticas más importantes que un premio. Hice la película porque me salió del corazón"
-[YouTube] No se encontró tráiler confiable para Javier Bardem apenas era conocido cuando John Malkovich viajó a España para ficharle: "¡No puedo decir nada en inglés y me está dando este papel que ni siquiera puedo leer!"
-[movies] Saltado porque no tiene tráiler confiable: Javier Bardem apenas era conocido cuando John Malkovich viajó a España para ficharle: "¡No puedo decir nada en inglés y me está dando este papel que ni siquiera puedo leer!"
-[YouTube] No se encontró tráiler confiable para La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
-[movies] Saltado porque no tiene tráiler confiable: La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
-[YouTube] No se encontró tráiler confiable para La frase de 'El señor de los anillos' que no tiene sentido: plantea serias preguntas sobre la alimentación de los orcos
-[movies] Saltado porque no tiene tráiler confiable: La frase de 'El señor de los anillos' que no tiene sentido: plantea serias preguntas sobre la alimentación de los orcos
-[movies] Saltado por tema bloqueado: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
+[movies] Candidatos encontrados: 34 | Límite: 1
+[YouTube] No se encontró tráiler confiable para Michael Caine protagonizó la vergonzosa secuela de una mítica película de Spielberg: "No lo he visto, pero he visto la casa que le compró a mi madre"
+[movies] Saltado porque no tiene tráiler confiable: Michael Caine protagonizó la vergonzosa secuela de una mítica película de Spielberg: "No lo he visto, pero he visto la casa que le compró a mi madre"
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
