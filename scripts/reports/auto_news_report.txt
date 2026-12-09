@@ -1,16 +1,17 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-08T23:29:16.495555+00:00
+Fecha UTC: 2026-12-09T11:08:25.586685+00:00
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
 [movies] Saltado noticia no apta para películas: La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
+[movies] Saltado porque no es estreno 2026: El nuevo papel de Millie Bobby Brown en Netflix tras 'Stranger Things' y 'Enola Holmes': ya están disponibles las primeras imágenes de 'Just Picture It' (2015)
+[movies] Saltado noticia no apta para películas: Marlon Brando, en la década de 1970, sobre Estados Unidos: "Cuando oigo que este país defiende la libertad, me doy cuenta de que no es cierto"
+[movies] Saltado noticia no apta para películas: Si te ha gustado 'Orgullo y prejuicio', tienes que ver en Netflix esta joya absoluta que adapta otra novela de Janes Austen
+[movies] Saltado porque no es estreno 2026: El paraíso gallego de apenas 200 habitantes y bandera azul que recibe a Javier Ambrossi y Macarena García cada verano (2027)
 [movies] Saltado porque no es estreno 2026: "Una pequeña joya de película": con una calificación de 3,9 sobre 5, es la película que definitivamente debes ver esta semana (2016)
 [movies] Saltado noticia no apta para películas: Jamie Lee Curtis vio una foto en una revista y dijo: 'Me voy a casar con ese tipo": ya han celebrado 42 años de matrimonio
 [movies] Saltado noticia no apta para películas: 46 semanas ininterrumpidas de rodaje y tomas repetidas hasta 95 veces: la extrema perfección de Stanley Kubrick
-[movies] Saltado noticia no apta para películas: 7 películas donde una buena dirección evitó el desastre absoluto
+[movies] Saltado noticia no apta para películas: Clint Eastwood: "Lo que me gusta hacer es lo que llamo un corte cruel... A Spielberg también le gusta hacer eso"
 [movies] Saltado porque no es estreno 2026: El camino al Oscar de 'La bola negra' parece claro tras las nominaciones Globos de Oro 2027: cuenta con siete nominaciones y está al nivel de 'La odisea' (2027)
-[movies] Saltado noticia no apta para películas: Hoy en Netflix: la mejor película de la plataforma de este año que muchos no saben ni que existe
-[movies] Saltado noticia no apta para películas: Javier Ambrossi sobre los Oscar: "Hay otros intereses, otras implicaciones sociales y políticas más importantes que un premio. Hice la película porque me salió del corazón"
-[movies] Saltado noticia no apta para películas: Con 5.109 nombres registrados, esta es la película con el mayor número de personas acreditadas
 [movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
 [movies] Saltado noticia no apta para películas: El público dicta sentencia a 'La Mesa': El programa de Cristina Pardo en Antena 3 sorprende, pero repite un error muy común
 [movies] Saltado noticia no apta para películas: "Me ha arruinado": La concursante de 'Gran Hermano' a la que la vida le dio un vuelco tras su paso por el 'reality'
@@ -19,7 +20,7 @@ Fecha UTC: 2026-12-08T23:29:16.495555+00:00
 [movies] Saltado noticia no apta para películas: Fue uno de los primeros presentadores de 'Club Disney' y lleva toda la vida en televisión, pero no nos hemos dado cuenta
 [movies] Saltado noticia no apta para películas: Por qué 'Los Comodones' no siguen en 'Saber y ganar': Este es el dinero que han acumulado Orestes Barbero, Nacho Mangut y Susana García
 [movies] Saltado noticia no apta para películas: Lolita Flores: "Vendía muchas exclusivas que me ayudaban a vivir y tenía que enseñar a mis hijos. Entonces no te das cuenta"
-[movies] Candidatos encontrados: 34 | Límite: 1
+[movies] Candidatos encontrados: 33 | Límite: 1
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
