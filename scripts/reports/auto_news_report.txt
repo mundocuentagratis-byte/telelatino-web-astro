@@ -1,33 +1,30 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-10T19:32:50.526355+00:00
-[movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+Fecha UTC: 2026-12-11T10:08:34.351915+00:00
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
 [movies] Saltado noticia no apta para películas: La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
+[movies] Saltado noticia no apta para películas: Penélope Cruz: "Amo mi país, España, y elijo vivir allí, pero siempre me he sentido ciudadana del mundo"
+[movies] Saltado noticia no apta para películas: 'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una de las páginas más brillantes del género de la ciencia ficción
 [movies] Saltado noticia no apta para películas: 99 minutos de pura tensión que te deja clavado en el asiento: esta película nominada al Oscar no te deja impasible
 [movies] Saltado porque no es estreno 2026: "A Cate Blanchett le presenté la idea en 2011. Me dijo: 'Mis dos hijos son grandes fans. Cuéntame más": 15 años después, por fin la vemos en 'Cómo entrenar a tu dragón 2' (2010)
 [movies] Saltado noticia no apta para películas: Hace 22 años, Will Smith no pudo responder a un robot. Ahora, su pregunta está más de actualidad que nunca con la IA
 [movies] Saltado porque no es estreno 2026: Iniesta se convierte en Marcelo y Pedro Rodríguez en Fabiana Sevillano en 'Jumanji: mundo abierto' (2005)
-[movies] Saltado porque no es estreno 2026: Pocas películas me parecen hoy tan pertinentes y necesarias para intentar explicar el mundo en el que vivimos ahora mismo como 'Artificial' (2024)
+[movies] Saltado noticia no apta para películas: Blanca Suárez (38 años): "Tenía muchas ganas de coincidir con Mario Casas. Para mí es uno de los mejores actores que tiene este país, el que más ha crecido"
 [movies] Saltado porque no es estreno 2026: Carmen Machi, presentadora de los Goya 2027: "Lo que queremos proyectar es lo importante que es el cine más allá del gobierno que esté" (2027)
+[movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
 [movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
-[movies] Saltado noticia no apta para películas: El público dicta sentencia a 'La Mesa': El programa de Cristina Pardo en Antena 3 sorprende, pero repite un error muy común
 [movies] Saltado noticia no apta para películas: "Me ha arruinado": La concursante de 'Gran Hermano' a la que la vida le dio un vuelco tras su paso por el 'reality'
+[movies] Saltado porque no es estreno 2026: Hace 15 años que dejó a su pareja en pleno directo de 'Gran Hermano', ahora confirma que llevan dos años juntos (2025)
+[movies] Saltado noticia no apta para películas: 'GH VIP 9' anunció a su segundo expulsado y Paloma González explicó el motivo de su abandono: Esta es la nueva lista de nominados
 [movies] Saltado noticia no apta para películas: El pueblo de Guipúzcoa en el que viven Karlos Arguiñano y sus siete hijos: "De aquí me tendrán que sacar con los pies por delante"
 [movies] Saltado noticia no apta para películas: Gonzalo Montoya, sobre lo que se ganaba en 'Gran Hermano' hace 13 años: "Si llegabas al mes sumaba 1.200 euros"
 [movies] Saltado noticia no apta para películas: Fue uno de los primeros presentadores de 'Club Disney' y lleva toda la vida en televisión, pero no nos hemos dado cuenta
 [movies] Saltado noticia no apta para películas: Por qué 'Los Comodones' no siguen en 'Saber y ganar': Este es el dinero que han acumulado Orestes Barbero, Nacho Mangut y Susana García
-[movies] Saltado noticia no apta para películas: Lolita Flores: "Vendía muchas exclusivas que me ayudaban a vivir y tenía que enseñar a mis hijos. Entonces no te das cuenta"
-[movies] Candidatos encontrados: 34 | Límite: 1
-[IA] Probando proveedor openai: 'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: 'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: 'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una
-[IA] cohere falló (error): Cohere error 404: {"id":"7da611f1-ff9b-4d0b-87e3-bc13f29bee1f","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: 'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una
+[movies] Candidatos encontrados: 36 | Límite: 1
+[IA] Probando proveedor cohere: Año cero: El nacimiento de Cristo
+[IA] cohere falló (error): Cohere error 404: {"id":"a9f9a9bc-3829-4892-9009-733c34f91692","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: Año cero: El nacimiento de Cristo
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/dune-parte-3-llega-a-los-cines-para-cerrar-la-trilogia-epica-2026-12-10-0d6f2e.md
+[OK] Publicado: src/content/blog/ano-cero-el-nacimiento-de-cristo-todo-sobre-la-pelicula-2026-12-11-4b52af.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
