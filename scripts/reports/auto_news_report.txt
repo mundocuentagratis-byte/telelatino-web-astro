@@ -1,30 +1,31 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-11T10:08:34.351915+00:00
+Fecha UTC: 2026-12-12T05:47:35.465603+00:00
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado noticia no apta para películas: La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
-[movies] Saltado noticia no apta para películas: Penélope Cruz: "Amo mi país, España, y elijo vivir allí, pero siempre me he sentido ciudadana del mundo"
-[movies] Saltado noticia no apta para películas: 'Dune: parte tres': el cierre de un monumento cinematográfico que ha escrito una de las páginas más brillantes del género de la ciencia ficción
+[movies] Saltado porque no es estreno 2026: Más de 1.200 millones recaudados y una nueva película en 3 meses: la saga de aventuras de Jim Carrey y Keanu Reeves ahora promete viajes en el tiempo (2027)
+[movies] Saltado noticia no apta para películas: Robert Downey Jr. sobre su regreso como Doctor Muerte en 'Vengadores: Doomsday': "Eso es lo que mejor sabe hacer Marvel: sorprender con lo inesperado"
+[movies] Saltado noticia no apta para películas: Cada vez que veo esta película descubro algo nuevo, y la he visto al menos 40 veces: no es de las más conocidas de Christopher Nolan pero merece todo tu tiempo
 [movies] Saltado noticia no apta para películas: 99 minutos de pura tensión que te deja clavado en el asiento: esta película nominada al Oscar no te deja impasible
 [movies] Saltado porque no es estreno 2026: "A Cate Blanchett le presenté la idea en 2011. Me dijo: 'Mis dos hijos son grandes fans. Cuéntame más": 15 años después, por fin la vemos en 'Cómo entrenar a tu dragón 2' (2010)
-[movies] Saltado noticia no apta para películas: Hace 22 años, Will Smith no pudo responder a un robot. Ahora, su pregunta está más de actualidad que nunca con la IA
-[movies] Saltado porque no es estreno 2026: Iniesta se convierte en Marcelo y Pedro Rodríguez en Fabiana Sevillano en 'Jumanji: mundo abierto' (2005)
-[movies] Saltado noticia no apta para películas: Blanca Suárez (38 años): "Tenía muchas ganas de coincidir con Mario Casas. Para mí es uno de los mejores actores que tiene este país, el que más ha crecido"
-[movies] Saltado porque no es estreno 2026: Carmen Machi, presentadora de los Goya 2027: "Lo que queremos proyectar es lo importante que es el cine más allá del gobierno que esté" (2027)
-[movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
-[movies] Saltado noticia no apta para películas: La Fiscalía pide a Gustavo González, ex de 'Sálvame', 447 años de cárcel por descubrimiento y revelación de secretos de famosos
 [movies] Saltado noticia no apta para películas: "Me ha arruinado": La concursante de 'Gran Hermano' a la que la vida le dio un vuelco tras su paso por el 'reality'
+[movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
 [movies] Saltado porque no es estreno 2026: Hace 15 años que dejó a su pareja en pleno directo de 'Gran Hermano', ahora confirma que llevan dos años juntos (2025)
+[movies] Saltado porque no es estreno 2026: La taberna de Sevilla que triunfa tras participar en 'Pesadilla en la cocina': "Hicimos una mezcla de lo suyo y lo nuestro" (2025)
+[movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
+[movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' anunció a su segundo expulsado y Paloma González explicó el motivo de su abandono: Esta es la nueva lista de nominados
 [movies] Saltado noticia no apta para películas: El pueblo de Guipúzcoa en el que viven Karlos Arguiñano y sus siete hijos: "De aquí me tendrán que sacar con los pies por delante"
 [movies] Saltado noticia no apta para películas: Gonzalo Montoya, sobre lo que se ganaba en 'Gran Hermano' hace 13 años: "Si llegabas al mes sumaba 1.200 euros"
-[movies] Saltado noticia no apta para películas: Fue uno de los primeros presentadores de 'Club Disney' y lleva toda la vida en televisión, pero no nos hemos dado cuenta
-[movies] Saltado noticia no apta para películas: Por qué 'Los Comodones' no siguen en 'Saber y ganar': Este es el dinero que han acumulado Orestes Barbero, Nacho Mangut y Susana García
-[movies] Candidatos encontrados: 36 | Límite: 1
-[IA] Probando proveedor cohere: Año cero: El nacimiento de Cristo
-[IA] cohere falló (error): Cohere error 404: {"id":"a9f9a9bc-3829-4892-9009-733c34f91692","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Año cero: El nacimiento de Cristo
+[movies] Candidatos encontrados: 39 | Límite: 1
+[IA] Probando proveedor openai: Cartas de estado
+[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[IA] Probando proveedor mistral: Cartas de estado
+[IA] mistral falló (cuota): API error occurred: Status 402
+{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
+[IA] Probando proveedor cohere: Cartas de estado
+[IA] cohere falló (error): Cohere error 404: {"id":"698860fe-95f6-4f60-b22b-c166fc5f1567","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: Cartas de estado
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/ano-cero-el-nacimiento-de-cristo-todo-sobre-la-pelicula-2026-12-11-4b52af.md
+[OK] Publicado: src/content/blog/cartas-de-estado-fecha-trama-y-detalles-del-drama-2026-12-12-8372dd.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
