@@ -1,30 +1,24 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-13T00:00:09.119895+00:00
+Fecha UTC: 2026-12-13T13:15:09.154980+00:00
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado porque no es estreno 2026: La escena más mítica de 'Forrest Gump' casi no existe: el estudio se negó a financiarla y Tom Hanks la pagó de su bolsillo (2022)
-[movies] Saltado noticia no apta para películas: Es una de las mejores películas de ciencia ficción de la historia, pero tuvo que pagar a un escritor que no tenía nada que ver para poder existir
-[movies] Saltado noticia no apta para películas: El CGI se ve peor que hace 20 años y un experto que ha trabajado en 'Vengadores: Doomsday' señala a los culpables: "Las empresas producen en masa"
+[movies] Saltado noticia no apta para películas: 22 estrenos en Netflix: esta semana, la única historia de la tragedia de los Andes que no nos habían contado
+[movies] Saltado noticia no apta para películas: La escena más mítica de 'Forrest Gump' casi no existe: el estudio se negó a financiarla y Tom Hanks la pagó de su bolsillo
 [movies] Saltado porque no es estreno 2026: “Stallone no estuvo involucrado”: Dolph Lundgren explica con franqueza por qué 'Los Mercenarios 4' no funcionó (2023)
-[movies] Saltado noticia no apta para películas: Este es el único actor de la historia que ha aparecido en dos de las tres películas con más premios Oscar
-[movies] Saltado noticia no apta para películas: Salma Hayek: "Antonio Banderas siempre ha estado ahí en los momentos duros. Mantener una amistad durante tanto tiempo en este negocio es un gran orgullo"
-[movies] Saltado porque no es estreno 2026: Más de 1.200 millones recaudados y una nueva película en 3 meses: la saga de aventuras de Jim Carrey y Keanu Reeves ahora promete viajes en el tiempo (2027)
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' anunció a su segundo expulsado y Paloma González explicó el motivo de su abandono: Esta es la nueva lista de nominados
 [movies] Saltado noticia no apta para películas: "Me ha arruinado": La concursante de 'Gran Hermano' a la que la vida le dio un vuelco tras su paso por el 'reality'
-[movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
 [movies] Saltado porque no es estreno 2026: Hace 15 años que dejó a su pareja en pleno directo de 'Gran Hermano', ahora confirma que llevan dos años juntos (2025)
+[movies] Saltado noticia no apta para películas: Pablo Motos, sobre Pedro Sánchez: "Ha sido el presidente más tóxico. Aunque igual pasa el tiempo y se olvidan las cosas malas y quedan las buenas"
+[movies] Saltado noticia no apta para películas: "Llegó un momento en que a Natalia Ferviú se le hincharon las pelotas": la confesión de Cristina Rodríguez de sus compañeros de 'Cámbiame'
 [movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
 [movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
 [movies] Saltado noticia no apta para películas: El pueblo de Guipúzcoa en el que viven Karlos Arguiñano y sus siete hijos: "De aquí me tendrán que sacar con los pies por delante"
 [movies] Saltado noticia no apta para películas: Gonzalo Montoya, sobre lo que se ganaba en 'Gran Hermano' hace 13 años: "Si llegabas al mes sumaba 1.200 euros"
-[movies] Candidatos encontrados: 39 | Límite: 1
-[IA] Probando proveedor mistral: Charlie y Harper
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Charlie y Harper
-[IA] cohere falló (error): Cohere error 404: {"id":"daf18083-b148-456a-a265-28918734c8d9","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Charlie y Harper
+[movies] Candidatos encontrados: 43 | Límite: 1
+[IA] Probando proveedor cohere: Charlie, el Superperro
+[IA] cohere falló (error): Cohere error 404: {"id":"4a851f5e-abd3-4dab-a93f-2574bbc36582","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: Charlie, el Superperro
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/charlie-y-harper-todo-sobre-el-drama-romantico-2026-12-13-c708a7.md
+[OK] Publicado: src/content/blog/charlie-el-superperro-todo-sobre-la-pelicula-familiar-de-animacion-2026-12-13-02b107.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
