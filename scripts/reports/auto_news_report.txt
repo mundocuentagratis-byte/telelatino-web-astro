@@ -1,38 +1,20 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-14T06:22:39.162865+00:00
+Fecha UTC: 2026-12-15T04:59:08.207572+00:00
 [movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado noticia no apta para películas: La exitosa obra de teatro 'Burundanga' da el salto a la gran pantalla de la mano del director José Corbacho
+[movies] Saltado porque no es estreno 2026: Inde Navarrette sobre 'La bola negra': ‚ÄúMe hizo pensar que ten√≠a que volver a verla, porque hab√≠a much√≠simas cosas que se me hab√≠an escapado‚Äù (2027)
+[movies] Saltado noticia no apta para películas: Jennifer Lopez sobre la reacción de sus hijos gemelos a su divorcio de Ben Affleck: "Me estaban reprochando cosas. Tuve que decirles: 'Yo también estoy sufriendo"
+[movies] Saltado noticia no apta para películas: Así llegamos a 'Vengadores: Doomsday': todo lo que ha pasado en el universo antes del estreno de la película
 [movies] Saltado porque no es estreno 2026: Esta semana en Netflix, una deliciosa ganadora del Oscar a Mejor película: una obra monumental con Leonardo DiCaprio (2025)
-[movies] Saltado noticia no apta para películas: 'Pretty Woman' iba a llamarse '3000' y no era una comedia romántica: así convirtió Disney un drama sobre drogas en un clásico eterno
-[movies] Saltado porque no es estreno 2026: "Todos dijeron que no": Brad Pitt y Leonardo DiCaprio rechazaron una película que pasó a la historia (2018)
-[movies] Saltado noticia no apta para películas: La película de superhéroes que debía competir con 'Iron Man' y 'El Caballero Oscuro' pero de la que nadie se acuerda
-[movies] Saltado noticia no apta para películas: Matthew McConaughey rechazó un papel en Marvel para protagonizar uno de los mayores fracasos de su carrera
-[movies] Saltado noticia no apta para películas: La condición que impuso Nicole Kimpel para empezar su relación con Antonio Banderas
-[movies] Saltado noticia no apta para películas: La joya de ciencia ficción que todos hemos olvidado y vale la pena volver a ver: puro horror con 3 escenas
-[movies] Saltado noticia no apta para películas: Una niña de 13 años escribió una película en 6 días y terminó marcando a toda una generación
-[movies] Saltado noticia no apta para películas: La película española más cara de nuestra historia fue también un sonado fracaso: esperaban recaudar 100 millones y se quedaron en 9
-[movies] Saltado noticia no apta para películas: 22 estrenos en Netflix: esta semana, la única historia de la tragedia de los Andes que no nos habían contado
-[movies] Saltado noticia no apta para películas: Es una de las mejores películas de ciencia ficción de la historia, pero tuvo que pagar a un escritor que no tenía nada que ver para poder existir
-[movies] Saltado noticia no apta para películas: El CGI se ve peor que hace 20 años y un experto que ha trabajado en 'Vengadores: Doomsday' señala a los culpables: "Las empresas producen en masa"
-[movies] Saltado noticia no apta para películas: 'GH VIP 9' anunció a su segundo expulsado y Paloma González explicó el motivo de su abandono: Esta es la nueva lista de nominados
 [movies] Saltado porque no es estreno 2026: Hace 15 años que dejó a su pareja en pleno directo de 'Gran Hermano', ahora confirma que llevan dos años juntos (2025)
-[movies] Saltado noticia no apta para películas: "Me ha arruinado": La concursante de 'Gran Hermano' a la que la vida le dio un vuelco tras su paso por el 'reality'
 [movies] Saltado noticia no apta para películas: La nueva vida de Jorge Berrocal, el concursante de 'Gran Hermano 1' que ahora trabaja en el aeropuerto
-[movies] Saltado noticia no apta para películas: "Llegó un momento en que a Natalia Ferviú se le hincharon las pelotas": la confesión de Cristina Rodríguez de sus compañeros de 'Cámbiame'
 [movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
 [movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
-[movies] Saltado noticia no apta para películas: El pueblo de Guipúzcoa en el que viven Karlos Arguiñano y sus siete hijos: "De aquí me tendrán que sacar con los pies por delante"
-[movies] Candidatos encontrados: 37 | Límite: 1
-[YouTube] No se encontró tráiler confiable para Dos + dos
-[movies] Saltado porque no tiene tráiler confiable: Dos + dos
-[IA] Probando proveedor mistral: El día que ella volvió
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: El día que ella volvió
-[IA] cohere falló (error): Cohere error 404: {"id":"a63b1980-1046-4f95-83f1-99e042acb424","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: El día que ella volvió
+[movies] Candidatos encontrados: 44 | Límite: 1
+[IA] Probando proveedor cohere: El profesor y el amor
+[IA] cohere falló (error): Cohere error 404: {"id":"7ff85136-c43a-466b-9491-4bf14dcf945d","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: El profesor y el amor
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/el-dia-que-ella-volvio-lo-nuevo-del-cine-de-hong-sang-soo-2026-12-14-5f97f0.md
+[OK] Publicado: src/content/blog/el-profesor-y-el-amor-la-nueva-comedia-cinematografica-2026-12-15-2081c0.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
