@@ -1,20 +1,21 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-15T04:59:08.207572+00:00
-[movies] Saltado porque no es estreno 2026: Los Juegos del Hambre: Amanecer en la cosecha (None)
-[movies] Saltado porque no es estreno 2026: Inde Navarrette sobre 'La bola negra': ‚ÄúMe hizo pensar que ten√≠a que volver a verla, porque hab√≠a much√≠simas cosas que se me hab√≠an escapado‚Äù (2027)
-[movies] Saltado noticia no apta para películas: Jennifer Lopez sobre la reacción de sus hijos gemelos a su divorcio de Ben Affleck: "Me estaban reprochando cosas. Tuve que decirles: 'Yo también estoy sufriendo"
-[movies] Saltado noticia no apta para películas: Así llegamos a 'Vengadores: Doomsday': todo lo que ha pasado en el universo antes del estreno de la película
-[movies] Saltado porque no es estreno 2026: Esta semana en Netflix, una deliciosa ganadora del Oscar a Mejor película: una obra monumental con Leonardo DiCaprio (2025)
-[movies] Saltado porque no es estreno 2026: Hace 15 años que dejó a su pareja en pleno directo de 'Gran Hermano', ahora confirma que llevan dos años juntos (2025)
+Fecha UTC: 2026-12-16T03:42:05.493643+00:00
+[movies] Saltado porque no es estreno 2026: Entrega al límite (2027)
+[movies] Saltado noticia no apta para películas: Solo dos meses para que se estrene la primera película sobre los orígenes de una de las grandes sagas de fantasía que existen
+[movies] Saltado noticia no apta para películas: Ryan Reynolds se lo pasó en grande viendo reaccionar a Kevin Feige mientras destrozaba a Marvel: “Ha sido un fracaso tras otro tras otro”
+[movies] Saltado noticia no apta para películas: Ponte 'Dune 2' y pausa en el minuto 58 y 10 segundos: observa bien la cara de Rebecca Ferguson
+[movies] Saltado noticia no apta para películas: Javier Bardem, sobre la regla "innegociable" con Penélope Cruz: "Al menos uno de los dos debe estar siempre con nuestros hijos"
+[movies] Saltado noticia no apta para películas: Jordi Mollà (58 años): "He sido criticado en Estados Unidos por echarme la siesta, pero es que yo soy español, tío"
+[movies] Saltado noticia no apta para películas: Dick Van Dyke (101 años): "Algunas personas nacen para tener que luchar contra una espiral descendente. Yo nací con una perspectiva más optimista"
+[movies] Saltado porque no es estreno 2026: Premios Goya 2027: Lista completa de nominados (2027)
 [movies] Saltado noticia no apta para películas: La nueva vida de Jorge Berrocal, el concursante de 'Gran Hermano 1' que ahora trabaja en el aeropuerto
 [movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
 [movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
-[movies] Candidatos encontrados: 44 | Límite: 1
-[IA] Probando proveedor cohere: El profesor y el amor
-[IA] cohere falló (error): Cohere error 404: {"id":"7ff85136-c43a-466b-9491-4bf14dcf945d","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: El profesor y el amor
+[movies] Candidatos encontrados: 42 | Límite: 1
+[duplicado] Saltado por tema parecido: Gurú ~= Ali G: Kién es yo? El regreso del irreverente gurú del humor
+[IA] Probando proveedor gemini: Hansel & Gretel: Misión Bella Durmiente
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/el-profesor-y-el-amor-la-nueva-comedia-cinematografica-2026-12-15-2081c0.md
+[OK] Publicado: src/content/blog/hansel-y-gretel-mision-bella-durmiente-llega-al-cine-2026-12-16-a28320.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
