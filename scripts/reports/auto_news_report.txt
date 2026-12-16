@@ -1,99 +1,24 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-16T15:19:26.089859+00:00
+Fecha UTC: 2026-12-16T23:02:15.279842+00:00
+[movies] Saltado noticia no apta para películas: La referencia de 'El señor de los anillos' que realmente es una referencia a una de las obras menos conocidas de JRR Tolkien
+[movies] Saltado noticia no apta para películas: Dick Van Dyke, a sus 101 años: "Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio"
+[movies] Saltado noticia no apta para películas: Brad Pitt (62) sobre la actuación: "Trabajamos 14 horas al día durante meses y luego podemos relajarnos un poco"
+[movies] Saltado noticia no apta para películas: Arnold Schwarzenegger (79 años), tras ser nombrado “El Abuelo Más Sexy del Mundo”: “¿Quién se inventa estas cosas?”
 [movies] Saltado noticia no apta para películas: Debería sentirme ilusionado con el regreso de los Vengadores, pero todo lo que Marvel está haciendo con ‘Doomsday’ sólo me transmite inseguridad
-[movies] Saltado porque no es estreno 2026: Sofia Vergara sobre Eva Longoria: “Yo fui a Hollywood queriendo ser Eva Longoria y eso que ella es mucho menor que yo” (2001)
+[movies] Saltado noticia no apta para películas: Sofia Vergara sobre Eva Longoria: “Yo fui a Hollywood queriendo ser Eva Longoria y eso que ella es mucho menor que yo”
 [movies] Saltado noticia no apta para películas: Arnold Schwarzenegger plantó 15.000 árboles en Uganda: 3 años después se convirtió en un refugio fundamental para chimpancés en peligro
 [movies] Saltado noticia no apta para películas: Crítica 'Vengadores: Doomsday': una película fea y barroca con una acción climática cada quince minutos y algún que otro instante potente
-[movies] Saltado noticia no apta para películas: Spielberg no quería tener hijos. Fue rodar E.T. y cambiar de opinión: "Yo era un padre en esa película"
-[movies] Saltado noticia no apta para películas: Ryan Reynolds se lo pasó en grande viendo reaccionar a Kevin Feige mientras destrozaba a Marvel: “Ha sido un fracaso tras otro tras otro”
-[movies] Saltado noticia no apta para películas: Ponte 'Dune 2' y pausa en el minuto 58 y 10 segundos: observa bien la cara de Rebecca Ferguson
-[movies] Saltado noticia no apta para películas: Javier Bardem, sobre la regla "innegociable" con Penélope Cruz: "Al menos uno de los dos debe estar siempre con nuestros hijos"
 [movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
 [movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
-[movies] Candidatos encontrados: 42 | Límite: 1
-[movies] Saltado por tema bloqueado: Jasmine & Jambo
+[movies] Candidatos encontrados: 40 | Límite: 1
 [IA] Probando proveedor mistral: Kiro
 [IA] mistral falló (cuota): API error occurred: Status 402
 {"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
 [IA] Probando proveedor cohere: Kiro
-[IA] cohere falló (error): Cohere error 404: {"id":"2c353758-4bc0-41a7-985b-4dd1e896317d","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] cohere falló (error): Cohere error 404: {"id":"90127b00-6638-47ec-b944-c21d2bcb2117","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
 [IA] Probando proveedor gemini: Kiro
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Kiro
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Kiro
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[movies] Error generando artículo Kiro: Todos los proveedores de IA fallaron. [IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | [IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}} | [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor gemini: Lejos de los árboles
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Lejos de los árboles
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Lejos de los árboles
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Lejos de los árboles
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Lejos de los árboles
-[IA] cohere falló (error): Cohere error 404: {"id":"60e4bf93-877f-4ccd-8d48-7833feaee629","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[movies] Error generando artículo Lejos de los árboles: Todos los proveedores de IA fallaron. [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402} | [IA] cohere falló (error): Cohere error 404: {"id":"60e4bf93-877f-4ccd-8d48-7833feaee629","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[YouTube] No se encontró tráiler confiable para Los diarios de la boticaria: El Tesoro de la Difunta Dama
-[movies] Saltado porque no tiene tráiler confiable: Los diarios de la boticaria: El Tesoro de la Difunta Dama
-[IA] Probando proveedor cohere: Meditar
-[IA] cohere falló (error): Cohere error 404: {"id":"00f69901-9cb0-4e03-9342-1c2e1cedf126","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Meditar
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Meditar
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Meditar
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Meditar
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[movies] Error generando artículo Meditar: Todos los proveedores de IA fallaron. [IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}} | [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Salen las lobas
-[IA] cohere falló (error): Cohere error 404: {"id":"a0a9b950-fd79-4f35-91a1-ffd41fe9658f","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Salen las lobas
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Salen las lobas
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Salen las lobas
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Salen las lobas
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[movies] Error generando artículo Salen las lobas: Todos los proveedores de IA fallaron. [IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}} | [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor groq: We Are Aliens
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: We Are Aliens
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: We Are Aliens
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: We Are Aliens
-[IA] cohere falló (error): Cohere error 404: {"id":"9a49a1e6-3492-46be-8cf7-5315b2d05970","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: We Are Aliens
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[movies] Error generando artículo We Are Aliens: Todos los proveedores de IA fallaron. [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402} | [IA] cohere falló (error): Cohere error 404: {"id":"9a49a1e6-3492-46be-8cf7-5315b2d05970","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."} | [IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[YouTube] No se encontró tráiler confiable para "Llegó un momento en que a Natalia Ferviú se le hincharon las pelotas": la confesión de Cristina Rodríguez de sus compañeros de 'Cámbiame'
-[movies] Saltado porque no tiene tráiler confiable: "Llegó un momento en que a Natalia Ferviú se le hincharon las pelotas": la confesión de Cristina Rodríguez de sus compañeros de 'Cámbiame'
-[YouTube] No se encontró tráiler confiable para 'GH VIP 9' anunció a su segundo expulsado y Paloma González explicó el motivo de su abandono: Esta es la nueva lista de nominados
-[movies] Saltado porque no tiene tráiler confiable: 'GH VIP 9' anunció a su segundo expulsado y Paloma González explicó el motivo de su abandono: Esta es la nueva lista de nominados
-[YouTube] No se encontró tráiler confiable para 'GH VIP 9' aplazó la salvación de los nominados, pero anunció un giro importante: "¿Queréis 'Gran Hermano'? ¡Tenéis más 'Gran Hermano'!"
-[movies] Saltado porque no tiene tráiler confiable: 'GH VIP 9' aplazó la salvación de los nominados, pero anunció un giro importante: "¿Queréis 'Gran Hermano'? ¡Tenéis más 'Gran Hermano'!"
-[YouTube] No se encontró tráiler confiable para Además de actriz y ganadora del Oscar, Jamie Lee Curtis también es inventora: En 1987 patentó un pañal con un bolsillo incorporado para toallitas húmedas
-[movies] Saltado porque no tiene tráiler confiable: Además de actriz y ganadora del Oscar, Jamie Lee Curtis también es inventora: En 1987 patentó un pañal con un bolsillo incorporado para toallitas húmedas
-[YouTube] No se encontró tráiler confiable para Jordi Mollà (58 años): "He sido criticado en Estados Unidos por echarme la siesta, pero es que yo soy español, tío"
-[movies] Saltado porque no tiene tráiler confiable: Jordi Mollà (58 años): "He sido criticado en Estados Unidos por echarme la siesta, pero es que yo soy español, tío"
-[YouTube] No se encontró tráiler confiable para La nueva vida de Jorge Berrocal, el concursante de 'Gran Hermano 1' que ahora trabaja en el aeropuerto
-[movies] Saltado porque no tiene tráiler confiable: La nueva vida de Jorge Berrocal, el concursante de 'Gran Hermano 1' que ahora trabaja en el aeropuerto
-[YouTube] No se encontró tráiler confiable para Penélope Cruz (52 años) sobre trabajar con su marido Javier Bardem (57 años): "necesitamos quizá cinco o siete años entre películas para sentirnos seguros"
-[movies] Saltado porque no tiene tráiler confiable: Penélope Cruz (52 años) sobre trabajar con su marido Javier Bardem (57 años): "necesitamos quizá cinco o siete años entre películas para sentirnos seguros"
-[YouTube] No se encontró tráiler confiable para Solo dos meses para que se estrene la primera película sobre los orígenes de una de las grandes sagas de fantasía que existen
-[movies] Saltado porque no tiene tráiler confiable: Solo dos meses para que se estrene la primera película sobre los orígenes de una de las grandes sagas de fantasía que existen
-[movies] Publicados: 0
-Total películas publicadas: 0
+[IA] Artículo generado con gemini
+[OK] Publicado: src/content/blog/kiro-el-documental-sobre-la-leyenda-de-la-musica-gallega-2026-12-16-77eff0.md
+[movies] Publicados: 1
+Total películas publicadas: 1
 === Fin Movies ===
