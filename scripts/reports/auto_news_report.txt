@@ -1,62 +1,17 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-17T15:04:08.402214+00:00
+Fecha UTC: 2026-12-17T20:31:41.721247+00:00
 [movies] Saltado porque no es estreno 2026: Dune: Parte tres (None)
-[movies] Saltado noticia no apta para películas: 91 minutos de duración y suspense magistral: esta película destapó a Denis Villeneuve como maestro de su generación
 [movies] Saltado noticia no apta para películas: Lista de todos los personajes que aparecen en 'Vengadores: Doomsday'
 [movies] Saltado porque no es estreno 2026: Blanca Suárez sobre Mario Casas: "Es mi ex, pero a lo largo de estos 20 años ha estado en muchos momentos. Lo coloco en algo mucho más grande" (2017)
-[movies] Saltado noticia no apta para películas: La referencia de 'El señor de los anillos' que realmente es una referencia a una de las obras menos conocidas de JRR Tolkien
-[movies] Saltado noticia no apta para películas: Arnold Schwarzenegger (79 años), tras ser nombrado “El Abuelo Más Sexy del Mundo”: “¿Quién se inventa estas cosas?”
-[movies] Saltado porque no es estreno 2026: Sofia Vergara sobre Eva Longoria: “Yo fui a Hollywood queriendo ser Eva Longoria y eso que ella es mucho menor que yo” (2001)
+[movies] Saltado noticia no apta para películas: Robert Downey Jr., en 1989 sobre su padre, Robert Downey Sr.: "Me siento feliz de no ser como ningún otro actor, así como no creo que mi papá sea como cualquier otro director"
 [movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
 [movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
-[movies] Candidatos encontrados: 44 | Límite: 1
+[movies] Candidatos encontrados: 47 | Límite: 1
 [IA] Probando proveedor cohere: Meditar
-[IA] cohere falló (error): Cohere error 404: {"id":"99edaea5-e25f-4ace-9d22-ee8bbcf63e44","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] cohere falló (error): Cohere error 404: {"id":"b8872479-588a-4616-924a-7f8806993bda","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
 [IA] Probando proveedor gemini: Meditar
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Meditar
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Meditar
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Meditar
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[movies] Error generando artículo Meditar: Todos los proveedores de IA fallaron. [IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}} | [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Salen las lobas
-[IA] cohere falló (error): Cohere error 404: {"id":"0e7c0675-94a1-4697-ae67-8c5df96cb1b5","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Salen las lobas
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Salen las lobas
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Salen las lobas
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Salen las lobas
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[movies] Error generando artículo Salen las lobas: Todos los proveedores de IA fallaron. [IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}} | [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor gemini: Sonic 4: La película
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Sonic 4: La película
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Sonic 4: La película
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Sonic 4: La película
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Sonic 4: La película
-[IA] cohere falló (error): Cohere error 404: {"id":"99b9523e-a5f5-4e39-8e31-88dce3300089","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[movies] Error generando artículo Sonic 4: La película: Todos los proveedores de IA fallaron. [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402} | [IA] cohere falló (error): Cohere error 404: {"id":"99b9523e-a5f5-4e39-8e31-88dce3300089","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor mistral: We Are Aliens
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: We Are Aliens
-[IA] cohere falló (error): Cohere error 404: {"id":"b6490cef-7807-4f0d-94f4-24f5392b5aaa","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: We Are Aliens
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/we-are-aliens-todo-sobre-la-nueva-pelicula-de-animacion-2026-12-17-a146d6.md
+[OK] Publicado: src/content/blog/meditar-la-pelicula-documental-que-llegara-a-los-cines-2026-12-17-06e6de.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
