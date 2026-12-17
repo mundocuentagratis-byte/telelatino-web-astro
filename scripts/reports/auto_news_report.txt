@@ -1,5 +1,6 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-16T23:02:15.279842+00:00
+Fecha UTC: 2026-12-17T05:42:54.548865+00:00
+[movies] Saltado porque no es estreno 2026: Dune: Parte tres (None)
 [movies] Saltado noticia no apta para películas: La referencia de 'El señor de los anillos' que realmente es una referencia a una de las obras menos conocidas de JRR Tolkien
 [movies] Saltado noticia no apta para películas: Dick Van Dyke, a sus 101 años: "Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio"
 [movies] Saltado noticia no apta para películas: Brad Pitt (62) sobre la actuación: "Trabajamos 14 horas al día durante meses y luego podemos relajarnos un poco"
@@ -11,14 +12,9 @@ Fecha UTC: 2026-12-16T23:02:15.279842+00:00
 [movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
 [movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
 [movies] Candidatos encontrados: 40 | Límite: 1
-[IA] Probando proveedor mistral: Kiro
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Kiro
-[IA] cohere falló (error): Cohere error 404: {"id":"90127b00-6638-47ec-b944-c21d2bcb2117","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Kiro
+[IA] Probando proveedor gemini: Lejos de los árboles
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/kiro-el-documental-sobre-la-leyenda-de-la-musica-gallega-2026-12-16-77eff0.md
+[OK] Publicado: src/content/blog/lejos-de-los-arboles-drama-duelo-y-memoria-en-el-cine-2026-12-17-d37e7f.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
