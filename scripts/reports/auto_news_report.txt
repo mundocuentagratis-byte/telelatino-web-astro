@@ -1,29 +1,17 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-18T05:08:30.610389+00:00
+Fecha UTC: 2026-12-18T14:57:48.673112+00:00
 [movies] Saltado porque no es estreno 2026: Puedes verlo todo (None)
+[movies] Saltado porque no es estreno 2026: 'Ataque a los Titanes' tendrá su versión acción real con J.A Bayona, pero sin un importante detalle (2027)
+[movies] Saltado noticia no apta para películas: El otro gran estreno que se atreve a plantarle cara al 'Dunesday': un 'thriller' cocido a fuego lento con un 78%
+[movies] Saltado noticia no apta para películas: Jason Momoa confiesa lo aterrado que estaba por el debut de su hijo en 'Dune: Parte Tres': "Con 17 años es mejor que yo a los 35"
 [movies] Saltado porque no es estreno 2026: Los Javis sorprenden a Oliva Wilde: "Fuimos pareja durante 13 años. 'La invitación' nos conmovió porque tomamos la misma decisión, seguir siendo amigos' (2027)
-[movies] Saltado noticia no apta para películas: "Para mí, es una película sobre el dolor y la carga de una familia rota": Denis Villeneuve cierra su epopeya con 'Dune: parte tres'
-[movies] Saltado noticia no apta para películas: Es hija de dos grandes estrellas de Hollywood: hoy en día, es actriz y una apasionada de las relaciones internacionales
 [movies] Saltado noticia no apta para películas: En dos días llega a Netflix una de las mejores películas de ciencia ficción del año: con un 90% de aprobación y Scarlett Johansson en el reparto
-[movies] Saltado noticia no apta para películas: Hugh Laurie no disfrutó teniendo que presentar ‘SNL’: “Divertido en el sentido de que un accidente de coche del que sales con vida podría ser divertido”
-[movies] Saltado noticia no apta para películas: Greta Fernández, hija de Eduard Fernández: "Me hace gracia lo de nepo baby porque noto que no va nada conmigo. Cuando lo leo, no lo siento en absoluto un ataque"
-[movies] Saltado noticia no apta para películas: 91 minutos de duración y suspense magistral: esta película destapó a Denis Villeneuve como maestro de su generación
-[movies] Saltado noticia no apta para películas: Lo dicen los Russo: "Resulta difícil identificar el eje central del UCM. 'Vengadores: Doomsday' es un intento de recuperar un punto central"
-[movies] Saltado noticia no apta para películas: Lista de todos los personajes que aparecen en 'Vengadores: Doomsday'
-[movies] Saltado porque no es estreno 2026: Blanca Suárez sobre Mario Casas: "Es mi ex, pero a lo largo de estos 20 años ha estado en muchos momentos. Lo coloco en algo mucho más grande" (2017)
-[movies] Saltado noticia no apta para películas: La referencia de 'El señor de los anillos' que realmente es una referencia a una de las obras menos conocidas de JRR Tolkien
-[movies] Saltado noticia no apta para películas: Dick Van Dyke, a sus 101 años: "Siempre he hecho ejercicio tres días a la semana y sigo yendo al gimnasio"
-[movies] Saltado noticia no apta para películas: Sheila Casas, hermana de Mario Casas, se llevó 120.000€ en '¡Allá tú!'
-[movies] Saltado noticia no apta para películas: David Cantero sobre la situación de Telecinco: "Se han convertido en una cadena un poquito triste"
-[movies] Candidatos encontrados: 30 | Límite: 1
-[IA] Probando proveedor mistral: Desmadre en la granja
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Desmadre en la granja
-[IA] cohere falló (error): Cohere error 404: {"id":"91ad3d1a-53a6-4f1c-a452-8cff41116089","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Desmadre en la granja
+[movies] Candidatos encontrados: 41 | Límite: 1
+[IA] Probando proveedor cohere: El chico al borde del mundo
+[IA] cohere falló (error): Cohere error 404: {"id":"33432720-81a1-4bd4-bebf-26fdfb6e33d8","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: El chico al borde del mundo
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/desmadre-en-la-granja-todo-sobre-la-nueva-pelicula-de-andy-serkis-2026-12-18-3eb7bf.md
+[OK] Publicado: src/content/blog/el-chico-al-borde-del-mundo-nueva-pelicula-de-animacion-2026-12-18-ae768f.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
