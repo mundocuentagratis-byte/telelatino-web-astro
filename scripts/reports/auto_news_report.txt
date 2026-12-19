@@ -1,39 +1,20 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-19T19:47:13.859069+00:00
+Fecha UTC: 2026-12-19T22:58:36.750354+00:00
 [movies] Saltado porque no es estreno 2026: Puedes verlo todo (None)
+[movies] Saltado noticia no apta para películas: Steven Spielberg quedó perturbado tras el rodaje de una película, pero su siguiente paso fue dirigir la obra más criticada de su carrera
+[movies] Saltado porque no es estreno 2026: "No me permitieron hacerlo": Sandra Bullock siempre quiso protagonizar una obra maestra que luego ganó 4 premios Oscar (2004)
 [movies] Saltado noticia no apta para películas: Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta
-[movies] Saltado noticia no apta para películas: "No vi la película durante años porque me molestaba": hace 35 años, George Clooney perdió un papel frente a Brad Pitt que le dolió enormemente
 [movies] Saltado porque no es estreno 2026: Hace 25 años, Steven Spielberg rechazó dirigir dos grandes películas porque no suponían ningún reto para él: juntas hicieron más de 1.700 millones (2004)
+[movies] Saltado noticia no apta para películas: "Tenemos una política de cero gilipollas en nuestras películas": la película de Marvel que puso en vilo el futuro del estudio
 [movies] Saltado porque no es estreno 2026: Christopher Nolan tenía claro qué película quería dirigir tras 'El caballero oscuro', pero se le adelantaron y arruinaron el proyecto (2009)
 [movies] Saltado noticia no apta para películas: Hace ya 90 años que están intentando hacer una película de esta historia épica de fantasía, pero ahora parece que sí sale adelante
 [movies] Saltado noticia no apta para películas: El mayor arrepentimiento de la carrera de Leonardo DiCaprio es por culpa de 'Titanic': no pudo hacer esta "obra maestra"
 [movies] Saltado noticia no apta para películas: Blanca Romero (50 años): "Pasé una Navidad en casa de Julio iglesias en Punta Cana y mandó un avión privado a Marbella para traer huevos fritos con patatas"
 [movies] Saltado noticia no apta para películas: Las escenas post-créditos de 'Vengadores: Doomsday', explicada: El camino a 'Vengadores: Secret Wars'
-[movies] Saltado noticia no apta para películas: Debutó hace 27 años en una comedia de culto que fue un fracaso absoluto. Ahora es una de las actrices más famosas del mundo, ¿la reconoces?
-[movies] Saltado noticia no apta para películas: 2 semanas después de su estreno en cines, se estrena en Netflix una de las películas de ciencia ficción más ambiciosas del año
 [movies] Candidatos encontrados: 32 | Límite: 1
-[movies] Saltado por tema bloqueado: Talento para matar
 [IA] Probando proveedor gemini: Todo lo que no vemos
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: Todo lo que no vemos
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Todo lo que no vemos
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Todo lo que no vemos
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Todo lo que no vemos
-[IA] cohere falló (error): Cohere error 404: {"id":"fa4e9130-41aa-4724-8a81-2495259578be","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[movies] Error generando artículo Todo lo que no vemos: Todos los proveedores de IA fallaron. [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402} | [IA] cohere falló (error): Cohere error 404: {"id":"fa4e9130-41aa-4724-8a81-2495259578be","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[YouTube] No se encontró tráiler confiable para ¡Nieva!
-[movies] Saltado porque no tiene tráiler confiable: ¡Nieva!
-[YouTube] No se encontró tráiler confiable para "Tenemos una política de cero gilipollas en nuestras películas": la película de Marvel que puso en vilo el futuro del estudio
-[movies] Saltado porque no tiene tráiler confiable: "Tenemos una política de cero gilipollas en nuestras películas": la película de Marvel que puso en vilo el futuro del estudio
-[YouTube] No se encontró tráiler confiable para Clint Eastwood: "Nací cuando empezó la Depresión y hasta los 5 o 6 años no sabía nada. Se aseguraban de que mi hermana y yo tuviéramos algo, pero ellos estaban siempre al límite"
-[movies] Saltado porque no tiene tráiler confiable: Clint Eastwood: "Nací cuando empezó la Depresión y hasta los 5 o 6 años no sabía nada. Se aseguraban de que mi hermana y yo tuviéramos algo, pero ellos estaban siempre al límite"
-[YouTube] No se encontró tráiler confiable para La nueva vida de Gonzalo Montoya, de tocar fondo tras 'La isla de las tentaciones' a triunfar con su proyecto más auténtico: "Es más fácil trabajar en Google"
-[movies] Saltado porque no tiene tráiler confiable: La nueva vida de Gonzalo Montoya, de tocar fondo tras 'La isla de las tentaciones' a triunfar con su proyecto más auténtico: "Es más fácil trabajar en Google"
-[movies] Publicados: 0
-Total películas publicadas: 0
+[IA] Artículo generado con gemini
+[OK] Publicado: src/content/blog/todo-lo-que-no-vemos-el-nuevo-drama-espanol-que-llegara-al-cine-2026-12-19-f06834.md
+[movies] Publicados: 1
+Total películas publicadas: 1
 === Fin Movies ===
