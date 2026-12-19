@@ -1,5 +1,5 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-18T20:28:55.278132+00:00
+Fecha UTC: 2026-12-19T05:00:12.688787+00:00
 [movies] Saltado porque no es estreno 2026: Puedes verlo todo (None)
 [movies] Saltado noticia no apta para películas: Blanca Romero (50 años): "Pasé una Navidad en casa de Julio iglesias en Punta Cana y mandó un avión privado a Marbella para traer huevos fritos con patatas"
 [movies] Saltado noticia no apta para películas: Las escenas post-créditos de 'Vengadores: Doomsday', explicada: El camino a 'Vengadores: Secret Wars'
@@ -14,40 +14,15 @@ Fecha UTC: 2026-12-18T20:28:55.278132+00:00
 [movies] Saltado porque no es estreno 2026: Los Javis sorprenden a Oliva Wilde: "Fuimos pareja durante 13 años. 'La invitación' nos conmovió porque tomamos la misma decisión, seguir siendo amigos' (2027)
 [movies] Saltado noticia no apta para películas: "Para mí, es una película sobre el dolor y la carga de una familia rota": Denis Villeneuve cierra su epopeya con 'Dune: parte tres'
 [movies] Saltado noticia no apta para películas: Es hija de dos grandes estrellas de Hollywood: hoy en día, es actriz y una apasionada de las relaciones internacionales
-[movies] Saltado noticia no apta para películas: En dos días llega a Netflix una de las mejores películas de ciencia ficción del año: con un 90% de aprobación y Scarlett Johansson en el reparto
-[movies] Candidatos encontrados: 31 | Límite: 1
-[IA] Probando proveedor gemini: El elfo. Misterio en el bosque verde
-[IA] gemini falló (error): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
-[IA] Probando proveedor groq: El elfo. Misterio en el bosque verde
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: El elfo. Misterio en el bosque verde
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[movies] Candidatos encontrados: 30 | Límite: 1
 [IA] Probando proveedor mistral: El elfo. Misterio en el bosque verde
 [IA] mistral falló (cuota): API error occurred: Status 402
 {"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
 [IA] Probando proveedor cohere: El elfo. Misterio en el bosque verde
-[IA] cohere falló (error): Cohere error 404: {"id":"88ced6e4-c8da-4e9b-a84f-61931a9bc3c2","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[movies] Error generando artículo El elfo. Misterio en el bosque verde: Todos los proveedores de IA fallaron. [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402} | [IA] cohere falló (error): Cohere error 404: {"id":"88ced6e4-c8da-4e9b-a84f-61931a9bc3c2","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[duplicado] Saltado por tema parecido: King ~= Matthew McConaughey en \"Los Rivales de Amziah King\": Misterio y Drama
-[IA] Probando proveedor gemini: Perfectos conocidos
-[IA] gemini falló (error): Expecting property name enclosed in double quotes: line 3 column 1 (char 73)
-[IA] Probando proveedor groq: Perfectos conocidos
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: Perfectos conocidos
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Perfectos conocidos
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Perfectos conocidos
-[IA] cohere falló (error): Cohere error 404: {"id":"d10dc32c-c597-45bb-bd0f-6d04cd9303b7","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[movies] Error generando artículo Perfectos conocidos: Todos los proveedores de IA fallaron. [IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}} | [IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402} | [IA] cohere falló (error): Cohere error 404: {"id":"d10dc32c-c597-45bb-bd0f-6d04cd9303b7","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor cohere: Sonic 4: La película
-[IA] cohere falló (error): Cohere error 404: {"id":"945fe9f9-6aa5-48ae-9c2c-8688b0c581a4","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Sonic 4: La película
+[IA] cohere falló (error): Cohere error 404: {"id":"35be073d-28ca-4bad-b7a1-aabd6d29e29b","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: El elfo. Misterio en el bosque verde
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/sonic-4-la-pelicula-todo-lo-que-sabemos-de-su-trama-2026-12-18-030d0f.md
+[OK] Publicado: src/content/blog/el-elfo-misterio-en-el-bosque-verde-todo-sobre-la-pelicula-2026-12-19-f9703a.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
