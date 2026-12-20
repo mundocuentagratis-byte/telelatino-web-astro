@@ -1,18 +1,23 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-20T14:26:10.229577+00:00
+Fecha UTC: 2026-12-20T19:58:32.924211+00:00
 [movies] Saltado porque no es estreno 2026: Puedes verlo todo (None)
+[movies] Saltado noticia no apta para películas: Peter Jackson interpretó al mismo personaje en 'El señor de los anillos' con 12 años de diferencia
+[movies] Saltado porque no es estreno 2026: Reto visual: el inteligente detalle del que solo un verdadero fan de 'Crepúsculo' se daría cuenta (2008)
+[movies] Saltado porque no es estreno 2026: La película de ciencia ficción que ni su director puede superar: Es una de las mejores de la última década (2022)
+[movies] Saltado porque no es estreno 2026: "He firmado mi sentencia de muerte": Chris Evans estaba seguro de que 'Capitán América' ​​sería una mala película (2008)
+[movies] Saltado noticia no apta para películas: 'Harry Potter y La Piedra Filosofal' puede parecer la entrega más infantil, pero fue la más complicada: fue una carrera contrarreloj
 [movies] Saltado porque no es estreno 2026: "Esto es una confesión: me arrepiento": Guillermo del Toro dejó escapar un enorme proyecto de Universal que con él quizá no hubiese sido un fracaso (2017)
+[movies] Saltado noticia no apta para películas: "Una basura repugnante, inútil y vergonzosa": Esta película de culto de los 80 fue odiada por el mejor crítico del mundo
 [movies] Saltado noticia no apta para películas: Un especialista hizo un salto de fe de 38 metros para 'Assassin's Creed': es el mayor salto de los últimos 35 años, pero en la escena apenas se ve
+[movies] Saltado noticia no apta para películas: Steven Spielberg quedó perturbado tras el rodaje de una película, pero su siguiente paso fue dirigir la obra más criticada de su carrera
 [movies] Saltado porque no es estreno 2026: "No me permitieron hacerlo": Sandra Bullock siempre quiso protagonizar una obra maestra que luego ganó 4 premios Oscar (2004)
 [movies] Saltado noticia no apta para películas: Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta
+[movies] Saltado noticia no apta para películas: "No vi la película durante años porque me molestaba": hace 35 años, George Clooney perdió un papel frente a Brad Pitt que le dolió enormemente
 [movies] Saltado porque no es estreno 2026: Hace 25 años, Steven Spielberg rechazó dirigir dos grandes películas porque no suponían ningún reto para él: juntas hicieron más de 1.700 millones (2004)
-[movies] Saltado porque no es estreno 2026: Christopher Nolan tenía claro qué película quería dirigir tras 'El caballero oscuro', pero se le adelantaron y arruinaron el proyecto (2009)
-[movies] Candidatos encontrados: 35 | Límite: 1
-[IA] Probando proveedor cohere: Perfectos conocidos
-[IA] cohere falló (error): Cohere error 404: {"id":"ec4dc420-2164-47dc-9960-855456307037","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Perfectos conocidos
-[IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/perfectos-conocidos-la-nueva-pelicula-que-debes-tener-en-el-radar-2026-12-20-6c2cb6.md
-[movies] Publicados: 1
-Total películas publicadas: 1
+[movies] Candidatos encontrados: 30 | Límite: 1
+[YouTube] No se encontró tráiler confiable para Hace 34 años que le vimos por primera vez en televisión, hoy es uno de los presentadores más conocido de nuestro país
+[movies] Saltado porque no tiene tráiler confiable: Hace 34 años que le vimos por primera vez en televisión, hoy es uno de los presentadores más conocido de nuestro país
+[movies] Saltado por tema bloqueado: La fallida película que Schwarzenegger protagonizó por compromiso: siempre se nos olvida que existe, pero su director terminó en bancarrota
+[movies] Publicados: 0
+Total películas publicadas: 0
 === Fin Movies ===
