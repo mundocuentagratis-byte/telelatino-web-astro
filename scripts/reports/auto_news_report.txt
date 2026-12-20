@@ -1,22 +1,18 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-20T04:50:16.121584+00:00
+Fecha UTC: 2026-12-20T14:26:10.229577+00:00
 [movies] Saltado porque no es estreno 2026: Puedes verlo todo (None)
+[movies] Saltado porque no es estreno 2026: "Esto es una confesión: me arrepiento": Guillermo del Toro dejó escapar un enorme proyecto de Universal que con él quizá no hubiese sido un fracaso (2017)
+[movies] Saltado noticia no apta para películas: Un especialista hizo un salto de fe de 38 metros para 'Assassin's Creed': es el mayor salto de los últimos 35 años, pero en la escena apenas se ve
+[movies] Saltado porque no es estreno 2026: "No me permitieron hacerlo": Sandra Bullock siempre quiso protagonizar una obra maestra que luego ganó 4 premios Oscar (2004)
+[movies] Saltado noticia no apta para películas: Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta
 [movies] Saltado porque no es estreno 2026: Hace 25 años, Steven Spielberg rechazó dirigir dos grandes películas porque no suponían ningún reto para él: juntas hicieron más de 1.700 millones (2004)
 [movies] Saltado porque no es estreno 2026: Christopher Nolan tenía claro qué película quería dirigir tras 'El caballero oscuro', pero se le adelantaron y arruinaron el proyecto (2009)
-[movies] Saltado noticia no apta para películas: Las escenas post-créditos de 'Vengadores: Doomsday', explicada: El camino a 'Vengadores: Secret Wars'
-[movies] Saltado noticia no apta para películas: 2 semanas después de su estreno en cines, se estrena en Netflix una de las películas de ciencia ficción más ambiciosas del año
-[movies] Saltado porque no es estreno 2026: 'Ataque a los Titanes' tendrá su versión acción real con J.A Bayona, pero sin un importante detalle (2027)
-[movies] Candidatos encontrados: 37 | Límite: 1
-[YouTube] No se encontró tráiler confiable para "No vi la película durante años porque me molestaba": hace 35 años, George Clooney perdió un papel frente a Brad Pitt que le dolió enormemente
-[movies] Saltado porque no tiene tráiler confiable: "No vi la película durante años porque me molestaba": hace 35 años, George Clooney perdió un papel frente a Brad Pitt que le dolió enormemente
-[YouTube] No se encontró tráiler confiable para Blanca Romero (50 años): "Pasé una Navidad en casa de Julio iglesias en Punta Cana y mandó un avión privado a Marbella para traer huevos fritos con patatas"
-[movies] Saltado porque no tiene tráiler confiable: Blanca Romero (50 años): "Pasé una Navidad en casa de Julio iglesias en Punta Cana y mandó un avión privado a Marbella para traer huevos fritos con patatas"
-[YouTube] No se encontró tráiler confiable para Debutó hace 27 años en una comedia de culto que fue un fracaso absoluto. Ahora es una de las actrices más famosas del mundo, ¿la reconoces?
-[movies] Saltado porque no tiene tráiler confiable: Debutó hace 27 años en una comedia de culto que fue un fracaso absoluto. Ahora es una de las actrices más famosas del mundo, ¿la reconoces?
-[YouTube] No se encontró tráiler confiable para El mayor arrepentimiento de la carrera de Leonardo DiCaprio es por culpa de 'Titanic': no pudo hacer esta "obra maestra"
-[movies] Saltado porque no tiene tráiler confiable: El mayor arrepentimiento de la carrera de Leonardo DiCaprio es por culpa de 'Titanic': no pudo hacer esta "obra maestra"
-[YouTube] No se encontró tráiler confiable para Hace ya 90 años que están intentando hacer una película de esta historia épica de fantasía, pero ahora parece que sí sale adelante
-[movies] Saltado porque no tiene tráiler confiable: Hace ya 90 años que están intentando hacer una película de esta historia épica de fantasía, pero ahora parece que sí sale adelante
-[movies] Publicados: 0
-Total películas publicadas: 0
+[movies] Candidatos encontrados: 35 | Límite: 1
+[IA] Probando proveedor cohere: Perfectos conocidos
+[IA] cohere falló (error): Cohere error 404: {"id":"ec4dc420-2164-47dc-9960-855456307037","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: Perfectos conocidos
+[IA] Artículo generado con gemini
+[OK] Publicado: src/content/blog/perfectos-conocidos-la-nueva-pelicula-que-debes-tener-en-el-radar-2026-12-20-6c2cb6.md
+[movies] Publicados: 1
+Total películas publicadas: 1
 === Fin Movies ===
