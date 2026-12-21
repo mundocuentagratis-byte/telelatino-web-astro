@@ -1,6 +1,6 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-20T23:28:01.761020+00:00
-[movies] Saltado porque no es estreno 2026: Puedes verlo todo (None)
+Fecha UTC: 2026-12-21T05:24:10.009800+00:00
+[movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado noticia no apta para películas: Peter Jackson interpretó al mismo personaje en 'El señor de los anillos' con 12 años de diferencia
 [movies] Saltado porque no es estreno 2026: Reto visual: el inteligente detalle del que solo un verdadero fan de 'Crepúsculo' se daría cuenta (2008)
 [movies] Saltado porque no es estreno 2026: La película de ciencia ficción que ni su director puede superar: Es una de las mejores de la última década (2022)
@@ -12,10 +12,6 @@ Fecha UTC: 2026-12-20T23:28:01.761020+00:00
 [movies] Saltado porque no es estreno 2026: "No me permitieron hacerlo": Sandra Bullock siempre quiso protagonizar una obra maestra que luego ganó 4 premios Oscar (2004)
 [movies] Saltado noticia no apta para películas: Hoy en Netflix: Un infravalorado sangriento western de venganza de puntuación casi perfecta
 [movies] Candidatos encontrados: 32 | Límite: 1
-[YouTube] No se encontró tráiler confiable para "Una basura repugnante, inútil y vergonzosa": Esta película de culto de los 80 fue odiada por el mejor crítico del mundo
-[movies] Saltado porque no tiene tráiler confiable: "Una basura repugnante, inútil y vergonzosa": Esta película de culto de los 80 fue odiada por el mejor crítico del mundo
-[YouTube] No se encontró tráiler confiable para Una película de acción y ciencia ficción única en su especie: no es una joya pero solo dura 1 hora y media
-[movies] Saltado porque no tiene tráiler confiable: Una película de acción y ciencia ficción única en su especie: no es una joya pero solo dura 1 hora y media
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
