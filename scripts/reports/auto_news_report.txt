@@ -1,21 +1,19 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-22T02:05:33.666866+00:00
+Fecha UTC: 2026-12-22T11:26:45.409376+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
+[movies] Saltado porque no es estreno 2026: La película que destronó a 'Las guerreras k-pop': un 'thriller' frenético de 110 minutos (2025)
+[movies] Saltado porque no es estreno 2026: "Al nivel de obra maestra": con una calificación de 4.4 sobre 5, este es el mejor western del siglo XXI (y ganó 2 premios Óscar) (2012)
 [movies] Saltado porque no es estreno 2026: Ni 'Napoleón' ni 'Hannibal': La peor película de Ridley Scott es este filme de acción y aventuras que fue un fracaso (2000)
-[movies] Saltado porque no es estreno 2026: Robert De Niro (83 años): "No tengas miedo de fracasar. Atrévete a arriesgar, porque si no lo intentas, nunca lo sabrás" (2015)
+[movies] Saltado porque no es estreno 2026: Robert de Niro, sobre ser actor: "Siempre les digo a los que van a una audición: 'No tengáis miedo de hacer lo que os dicte vuestro instinto'" (2015)
 [movies] Saltado porque no es estreno 2026: La película gracias a la cual existe 'Matrix' es una de las mejores de ciencia ficción: tiene secuela y nadie se ha dado cuenta (2004)
+[movies] Saltado noticia no apta para películas: Jane Fonda cumple 89 años: "A partir de los 50 años, las personas tienden a ser más felices y menos ansiosas"
 [movies] Saltado porque no es estreno 2026: Una 'road movie' espiritual con una gran acogida en festivales: llega a los cines 'Oca' (2005)
+[movies] Saltado noticia no apta para películas: Carlos González, de 'La bola negra', aclara que no todo es miel sobre hojuelas: "Lo he pasado un poquito mal"
 [movies] Saltado porque no es estreno 2026: Tras el éxito en taquilla de 'Vengadores: Doomsday', los cinco estrenos más grandes de la historia del cine son de Marvel (2019)
-[movies] Saltado porque no es estreno 2026: 'Vengadores: Doomsday' podría haber tenido el mayor giro de guion de la historia de Marvel. Lo contaron desde el minuto uno. (2024)
-[movies] Saltado porque no es estreno 2026: Más de 10.000 millones en taquilla: la fuerza combinada de 'Vengadores: Doomsday' y 'Dune: Parte tres' supera un hito por primera vez en 7 años (2019)
-[movies] Saltado porque no es estreno 2026: La película más misteriosa de Makoto Shinkai, hasta ahora: Revelados el título, trama y su esperado estreno (2027)
-[movies] Candidatos encontrados: 35 | Límite: 1
-[YouTube] No se encontró tráiler confiable para Isabella Damon (20 años), la primera de las cuatro hijas de Matt Damon en entrar en la industria del entretenimiento
-[movies] Saltado porque no tiene tráiler confiable: Isabella Damon (20 años), la primera de las cuatro hijas de Matt Damon en entrar en la industria del entretenimiento
-[YouTube] No se encontró tráiler confiable para Jane Fonda cumple 89 años: "A partir de los 50 años, las personas tienden a ser más felices y menos ansiosas"
-[movies] Saltado porque no tiene tráiler confiable: Jane Fonda cumple 89 años: "A partir de los 50 años, las personas tienden a ser más felices y menos ansiosas"
-[YouTube] No se encontró tráiler confiable para Shiloh, hija de Angelina Jolie y Brad Pitt, se desmarca del legado familiar: "madre mía, los buenos genes de mamá son fuertes"
-[movies] Saltado porque no tiene tráiler confiable: Shiloh, hija de Angelina Jolie y Brad Pitt, se desmarca del legado familiar: "madre mía, los buenos genes de mamá son fuertes"
+[movies] Candidatos encontrados: 33 | Límite: 1
+[duplicado] Saltado por tema parecido: Karen Gillan, Kevin Hart, Dwayne Johnson y Jack Black eligen su logro, su debilidad y su ilusión: 'Jumanji: mundo abierto' llega a los cines ~= Jumanji: Mundo abierto, la aventura que regresa con Dwayne Johnson
+[YouTube] No se encontró tráiler confiable para Yolanda Ramos (58 años): "Tengo una casa en Cádiz, pero se me va mucho dinero en el alquiler en Madrid. Pago de alquiler lo que me costaría el préstamo de una casa de Franco en Galicia"
+[movies] Saltado porque no tiene tráiler confiable: Yolanda Ramos (58 años): "Tengo una casa en Cádiz, pero se me va mucho dinero en el alquiler en Madrid. Pago de alquiler lo que me costaría el préstamo de una casa de Franco en Galicia"
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
