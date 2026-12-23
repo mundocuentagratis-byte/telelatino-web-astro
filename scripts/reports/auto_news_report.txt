@@ -1,25 +1,25 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-23T00:25:24.659705+00:00
+Fecha UTC: 2026-12-23T11:24:09.867970+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+[movies] Saltado porque no es estreno 2026: A Clint Eastwood le ofrecieron protagonizar esta película varias veces, pero él siempre se negó: es una de las mejores novelas jamás escritas (2013)
+[movies] Saltado porque no es estreno 2026: Muere Clint Eastwood, el icono de Hollywood, a los 96 años (2024)
+[movies] Saltado noticia no apta para películas: Las mejores películas de Netflix este 2026: algunas de los estrenos más destacados del año, desenlaces por todo lo alto y sólido cine español
+[movies] Saltado porque no es estreno 2026: Oscar Isaac sobre Pedro Pascal, su amigo desde hace 22 años: "¿Cómo no enamorarse de él? Se puede sentir la gran bondad que irradia" (2006)
+[movies] Saltado noticia no apta para películas: Nunca me había dado cuenta del homenaje de Aragorn a Boromir en 'El señor de los anillos', pero ahora no puedo dejar de verlo
+[movies] Saltado porque no es estreno 2026: Disney recula y lleva a todas las salas la escena post-créditos de ‘Vengadores: Doomsday’ que era exclusiva de proyecciones premium (2019)
+[movies] Saltado noticia no apta para películas: Isabel Coixet sobre Anne Hathaway: "Yo a esta no le daría de comer. Hice varias campañas para Japón con ella [...] No me gusta esto de las dos caras"
+[movies] Saltado noticia no apta para películas: Jason Momoa lloró al ver a su hijo llegar al set de 'Dune: Parte Tres' por primera vez: "Cuando tienes hijos, es así. Lloro bastante a menudo"
 [movies] Saltado porque no es estreno 2026: En 2026, Anthony Mackie ha estrenado el gran taquillazo del año pero también uno de los peores fracasos económicos de la historia (2025)
 [movies] Saltado porque no es estreno 2026: Lucy DeVito (43) y Jake DeVito (39), dos de los tres hijos de Danny DeVito, hacen una inusual aparición pública con su padre (2017)
 [movies] Saltado porque no es estreno 2026: Sylvester Stallone sobre el declive del cine de acción: "Arnold Schwarzenegger y yo creamos algo que nunca antes había existido, y ahora se acabó" (2014)
-[movies] Saltado porque no es estreno 2026: La película que destronó a 'Las guerreras k-pop': un 'thriller' frenético de 110 minutos (2025)
-[movies] Saltado porque no es estreno 2026: "Al nivel de obra maestra": con una calificación de 4.4 sobre 5, este es el mejor western del siglo XXI (y ganó 2 premios Óscar) (2012)
-[movies] Candidatos encontrados: 34 | Límite: 1
-[IA] Probando proveedor groq: El Señor de los Anillos: La caza de Gollum
-[IA] groq falló (error): Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
-[IA] Probando proveedor openai: El Señor de los Anillos: La caza de Gollum
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: El Señor de los Anillos: La caza de Gollum
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: El Señor de los Anillos: La caza de Gollum
-[IA] cohere falló (error): Cohere error 404: {"id":"59dddb4b-e61f-40ca-b9ab-00373c331b0d","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: El Señor de los Anillos: La caza de Gollum
-[IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/el-senor-de-los-anillos-la-caza-de-gollum-todo-sobre-el-estreno-2026-12-23-03507c.md
-[movies] Publicados: 1
-Total películas publicadas: 1
+[movies] Saltado noticia no apta para películas: El actor de 'La que se avecina' que ganó el Gordo de Navidad y le cambió la vida: "Para mí fue fundamental esa lotería"
+[movies] Saltado noticia no apta para películas: Chris Hemsworth (44 años): "Estoy agotado del ritmo frenético. Supongo que es un efecto secundario de esta industria y del entorno, que es una especie de circo"
+[movies] Saltado noticia no apta para películas: Yolanda Ramos (58 años): "Tengo una casa en Cádiz, pero se me va mucho dinero en el alquiler en Madrid. Pago de alquiler lo que me costaría el préstamo de una casa de Franco en Galicia"
+[movies] Saltado noticia no apta para películas: Karen Gillan, Kevin Hart, Dwayne Johnson y Jack Black eligen su logro, su debilidad y su ilusión: 'Jumanji: mundo abierto' llega a los cines
+[movies] Candidatos encontrados: 27 | Límite: 1
+[YouTube] No se encontró tráiler confiable para 'GH VIP 9' sorprendió con el concursante expulsado y anunció la llegada de dos nuevas famosas: Esta es la nueva lista de nominados
+[movies] Saltado porque no tiene tráiler confiable: 'GH VIP 9' sorprendió con el concursante expulsado y anunció la llegada de dos nuevas famosas: Esta es la nueva lista de nominados
+[movies] Publicados: 0
+Total películas publicadas: 0
 === Fin Movies ===
