@@ -1,18 +1,27 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-23T18:58:05.502041+00:00
+Fecha UTC: 2026-12-24T00:13:38.450667+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+[movies] Saltado noticia no apta para películas: El padre de Carlos González también aparece en 'La bola negra': "Los Javis sabían que él quiso ser actor y fueron muy generosos"
+[movies] Saltado porque no es estreno 2026: En 2022, Millie Bobby Brown empleó su fortuna para rescatar animales en un rancho: cientos de perros se salvaron de ser sacrificados (2022)
+[movies] Saltado porque no es estreno 2026: 2027 se estrena con la nueva película de Javier Fesser, la secuela de uno de los grandes éxito del cine español de los últimos años (2027)
+[movies] Saltado noticia no apta para películas: A Clint Eastwood le ofrecieron protagonizar esta película varias veces, pero él siempre se negó: es una de las mejores novelas jamás escritas
+[movies] Saltado porque no es estreno 2026: Muere Clint Eastwood, el icono de Hollywood, a los 96 años (2024)
+[movies] Saltado noticia no apta para películas: Las mejores películas de Netflix este 2026: algunas de los estrenos más destacados del año, desenlaces por todo lo alto y sólido cine español
 [movies] Saltado porque no es estreno 2026: Oscar Isaac sobre Pedro Pascal, su amigo desde hace 22 años: "¿Cómo no enamorarse de él? Se puede sentir la gran bondad que irradia" (2006)
-[movies] Saltado porque no es estreno 2026: Disney recula y lleva a todas las salas la escena post-créditos de ‘Vengadores: Doomsday’ que era exclusiva de proyecciones premium (2019)
-[movies] Saltado porque no es estreno 2026: En 2026, Anthony Mackie ha estrenado el gran taquillazo del año pero también uno de los peores fracasos económicos de la historia (2025)
-[movies] Saltado porque no es estreno 2026: Lucy DeVito (43) y Jake DeVito (39), dos de los tres hijos de Danny DeVito, hacen una inusual aparición pública con su padre (2017)
-[movies] Saltado porque no es estreno 2026: Sylvester Stallone sobre el declive del cine de acción: "Arnold Schwarzenegger y yo creamos algo que nunca antes había existido, y ahora se acabó" (2014)
-[movies] Saltado noticia no apta para películas: Karen Gillan, Kevin Hart, Dwayne Johnson y Jack Black eligen su logro, su debilidad y su ilusión: 'Jumanji: mundo abierto' llega a los cines
-[movies] Saltado porque no es estreno 2026: La película que destronó a 'Las guerreras k-pop': un 'thriller' frenético de 110 minutos (2025)
-[movies] Saltado porque no es estreno 2026: "Al nivel de obra maestra": con una calificación de 4.4 sobre 5, este es el mejor western del siglo XXI (y ganó 2 premios Óscar) (2012)
-[movies] Candidatos encontrados: 33 | Límite: 1
-[movies] Saltado por tema bloqueado: Isabel Coixet sobre Anne Hathaway: "Yo a esta no le daría de comer. Hice varias campañas para Japón con ella [...] No me gusta esto de las dos caras"
-[movies] Saltado por tema bloqueado: Nunca me había dado cuenta del homenaje de Aragorn a Boromir en 'El señor de los anillos', pero ahora no puedo dejar de verlo
+[movies] Candidatos encontrados: 34 | Límite: 1
+[YouTube] No se encontró tráiler confiable para Clint Eastwood fue alcalde de Carmel-by-the-Sea durante dos años y recibió la visita del Rey Juan Carlos I: le aconsejó "no dejar entrar al viejo"
+[movies] Saltado porque no tiene tráiler confiable: Clint Eastwood fue alcalde de Carmel-by-the-Sea durante dos años y recibió la visita del Rey Juan Carlos I: le aconsejó "no dejar entrar al viejo"
+[YouTube] No se encontró tráiler confiable para La extensa familia de Clint Eastwood: dos matrimonios y ocho hijos de seis mujeres diferentes
+[movies] Saltado porque no tiene tráiler confiable: La extensa familia de Clint Eastwood: dos matrimonios y ocho hijos de seis mujeres diferentes
+[YouTube] No se encontró tráiler confiable para Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra
+[movies] Saltado porque no tiene tráiler confiable: Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra
+[YouTube] No se encontró tráiler confiable para Taylor Sheridan, creador de Yellowstone, rechazó cobrarle una clase a una joven de 17 años. Cinco años después ganó un Oscar
+[movies] Saltado porque no tiene tráiler confiable: Taylor Sheridan, creador de Yellowstone, rechazó cobrarle una clase a una joven de 17 años. Cinco años después ganó un Oscar
+[YouTube] No se encontró tráiler confiable para Una investigación de Forbes señala que 'Vengadores: Doomsday' podría haber costado más de 1.250 millones: si es correcto, necesita una de las mayores recaudaciones de la historia para ser rentable
+[movies] Saltado porque no tiene tráiler confiable: Una investigación de Forbes señala que 'Vengadores: Doomsday' podría haber costado más de 1.250 millones: si es correcto, necesita una de las mayores recaudaciones de la historia para ser rentable
+[YouTube] No se encontró tráiler confiable para Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original
+[movies] Saltado porque no tiene tráiler confiable: Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
