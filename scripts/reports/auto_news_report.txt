@@ -1,27 +1,22 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-24T00:13:38.450667+00:00
+Fecha UTC: 2026-12-24T11:23:56.202194+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+[movies] Saltado noticia no apta para películas: Si 'El señor de los anillos' es tu tradición navideña, prueba con esta otra película de aventuras de Netflix que estuvo 6 años con un 100% en Rotten Tomatoes
+[movies] Saltado porque no es estreno 2026: Para muchos, esta es una de las películas de ciencia ficción más infravaloradas de la historia: merece la pena verla sin saber nada (2013)
+[movies] Saltado noticia no apta para películas: Crítica de 'Puedes verlo todo': Nathan Fielder ha dinamitado el concepto de documental con esta película favorita para los Oscar
+[movies] Saltado porque no es estreno 2026: Demi Moore (64 años): "Mi hija mediana dijo: 'Quiero dejar de perder el tiempo enfocándome en todo lo que no soy, cuando podría estar celebrando todo lo que soy" (2024)
+[movies] Saltado noticia no apta para películas: Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra
+[movies] Saltado noticia no apta para películas: Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original
 [movies] Saltado noticia no apta para películas: El padre de Carlos González también aparece en 'La bola negra': "Los Javis sabían que él quiso ser actor y fueron muy generosos"
 [movies] Saltado porque no es estreno 2026: En 2022, Millie Bobby Brown empleó su fortuna para rescatar animales en un rancho: cientos de perros se salvaron de ser sacrificados (2022)
 [movies] Saltado porque no es estreno 2026: 2027 se estrena con la nueva película de Javier Fesser, la secuela de uno de los grandes éxito del cine español de los últimos años (2027)
-[movies] Saltado noticia no apta para películas: A Clint Eastwood le ofrecieron protagonizar esta película varias veces, pero él siempre se negó: es una de las mejores novelas jamás escritas
-[movies] Saltado porque no es estreno 2026: Muere Clint Eastwood, el icono de Hollywood, a los 96 años (2024)
-[movies] Saltado noticia no apta para películas: Las mejores películas de Netflix este 2026: algunas de los estrenos más destacados del año, desenlaces por todo lo alto y sólido cine español
-[movies] Saltado porque no es estreno 2026: Oscar Isaac sobre Pedro Pascal, su amigo desde hace 22 años: "¿Cómo no enamorarse de él? Se puede sentir la gran bondad que irradia" (2006)
-[movies] Candidatos encontrados: 34 | Límite: 1
-[YouTube] No se encontró tráiler confiable para Clint Eastwood fue alcalde de Carmel-by-the-Sea durante dos años y recibió la visita del Rey Juan Carlos I: le aconsejó "no dejar entrar al viejo"
-[movies] Saltado porque no tiene tráiler confiable: Clint Eastwood fue alcalde de Carmel-by-the-Sea durante dos años y recibió la visita del Rey Juan Carlos I: le aconsejó "no dejar entrar al viejo"
-[YouTube] No se encontró tráiler confiable para La extensa familia de Clint Eastwood: dos matrimonios y ocho hijos de seis mujeres diferentes
-[movies] Saltado porque no tiene tráiler confiable: La extensa familia de Clint Eastwood: dos matrimonios y ocho hijos de seis mujeres diferentes
-[YouTube] No se encontró tráiler confiable para Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra
-[movies] Saltado porque no tiene tráiler confiable: Más de 4 millones de españoles corrieron a verla al cine: Hoy en TV, una película de aventuras que hace 28 años no pudimos sentir más nuestra
-[YouTube] No se encontró tráiler confiable para Taylor Sheridan, creador de Yellowstone, rechazó cobrarle una clase a una joven de 17 años. Cinco años después ganó un Oscar
-[movies] Saltado porque no tiene tráiler confiable: Taylor Sheridan, creador de Yellowstone, rechazó cobrarle una clase a una joven de 17 años. Cinco años después ganó un Oscar
-[YouTube] No se encontró tráiler confiable para Una investigación de Forbes señala que 'Vengadores: Doomsday' podría haber costado más de 1.250 millones: si es correcto, necesita una de las mayores recaudaciones de la historia para ser rentable
-[movies] Saltado porque no tiene tráiler confiable: Una investigación de Forbes señala que 'Vengadores: Doomsday' podría haber costado más de 1.250 millones: si es correcto, necesita una de las mayores recaudaciones de la historia para ser rentable
-[YouTube] No se encontró tráiler confiable para Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original
-[movies] Saltado porque no tiene tráiler confiable: Uno de los mejores 'western' de todos los tiempos es un remake: una película con puntuación perfecta y mejor valorada que la original
+[movies] Saltado noticia no apta para películas: La extensa familia de Clint Eastwood: dos matrimonios y ocho hijos de seis mujeres diferentes
+[movies] Saltado noticia no apta para películas: Taylor Sheridan, creador de Yellowstone, rechazó cobrarle una clase a una joven de 17 años. Cinco años después ganó un Oscar
+[movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
+[movies] Candidatos encontrados: 30 | Límite: 1
+[YouTube] No se encontró tráiler confiable para Más de 25 años después, la fundación de Michael J. Fox ha recaudado 2.000 millones de dólares para la investigación
+[movies] Saltado porque no tiene tráiler confiable: Más de 25 años después, la fundación de Michael J. Fox ha recaudado 2.000 millones de dólares para la investigación
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
