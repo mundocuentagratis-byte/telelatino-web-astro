@@ -1,17 +1,32 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-25T05:51:51.939976+00:00
+Fecha UTC: 2026-12-25T15:39:52.701567+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+[movies] Saltado noticia no apta para películas: Alexis Bledel (45 años): "Mis padres no hablaban nada de inglés así que realmente estuve como en una burbuja latina cuando estudié"
+[movies] Saltado noticia no apta para películas: Penélope Cruz no dudó en dedicar su Goya a su amiga de hace más de 30 años, Goya Toledo: "Su trabajo es uno de los más impresionantes de este año"
+[movies] Saltado noticia no apta para películas: Jessica Chastain, sobre cómo Robin Williams hizo posible su carrera como actriz: “Cambió mi vida”
 [movies] Saltado noticia no apta para películas: El final de 'Regreso al futuro' tuvo que grabarse otra vez para la secuela. Habían pasado 5 años y la actriz había decidido no volver
 [movies] Saltado noticia no apta para películas: En el top 3 de lo más visto este año en Netflix con más de 110 millones de visualizaciones: un asfixiante 'thriller' de supervivencia con una atlética Charlize Theron
 [movies] Saltado noticia no apta para películas: Si 'El señor de los anillos' es tu tradición navideña, prueba con esta otra película de aventuras de Netflix que estuvo 6 años con un 100% en Rotten Tomatoes
 [movies] Saltado porque no es estreno 2026: Para muchos, esta es una de las películas de ciencia ficción más infravaloradas de la historia: merece la pena verla sin saber nada (2013)
+[movies] Saltado noticia no apta para películas: Crítica de 'Puedes verlo todo': Nathan Fielder ha dinamitado el concepto de documental con esta película favorita para los Oscar
+[movies] Saltado noticia no apta para películas: Más de 25 años después, la fundación de Michael J. Fox ha recaudado 2.000 millones de dólares para la investigación
 [movies] Saltado porque no es estreno 2026: Demi Moore (64 años): "Mi hija mediana dijo: 'Quiero dejar de perder el tiempo enfocándome en todo lo que no soy, cuando podría estar celebrando todo lo que soy" (2024)
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
-[movies] Candidatos encontrados: 38 | Límite: 1
-[IA] Probando proveedor gemini: BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING
+[movies] Candidatos encontrados: 30 | Límite: 1
+[movies] Saltado por tema bloqueado: Detective Conan: El caso especial número 30
+[YouTube] No se encontró tráiler confiable para Oca
+[movies] Saltado porque no tiene tráiler confiable: Oca
+[YouTube] No se encontró tráiler confiable para Silvesterkonzert live im Kino - Berliner Philharmoniker
+[movies] Saltado porque no tiene tráiler confiable: Silvesterkonzert live im Kino - Berliner Philharmoniker
+[IA] Probando proveedor mistral: The Legend Of Zelda
+[IA] mistral falló (cuota): API error occurred: Status 402
+{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
+[IA] Probando proveedor cohere: The Legend Of Zelda
+[IA] cohere falló (error): Cohere error 404: {"id":"084aa704-c52e-4855-a024-49daaa107671","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: The Legend Of Zelda
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/bts-world-tour-arirang-en-yakarta-llega-a-los-cines-2026-12-25-f5fde0.md
+[OK] Publicado: src/content/blog/the-legend-of-zelda-todo-sobre-la-esperada-pelicula-2026-12-25-14f86b.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
