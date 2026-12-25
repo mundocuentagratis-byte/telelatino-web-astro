@@ -1,5 +1,5 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-25T00:07:54.890278+00:00
+Fecha UTC: 2026-12-25T05:51:51.939976+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado noticia no apta para películas: El final de 'Regreso al futuro' tuvo que grabarse otra vez para la secuela. Habían pasado 5 años y la actriz había decidido no volver
@@ -8,17 +8,10 @@ Fecha UTC: 2026-12-25T00:07:54.890278+00:00
 [movies] Saltado porque no es estreno 2026: Para muchos, esta es una de las películas de ciencia ficción más infravaloradas de la historia: merece la pena verla sin saber nada (2013)
 [movies] Saltado porque no es estreno 2026: Demi Moore (64 años): "Mi hija mediana dijo: 'Quiero dejar de perder el tiempo enfocándome en todo lo que no soy, cuando podría estar celebrando todo lo que soy" (2024)
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
-[movies] Candidatos encontrados: 37 | Límite: 1
-[IA] Probando proveedor openai: Sucederá esta noche
-[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
-[IA] Probando proveedor mistral: Sucederá esta noche
-[IA] mistral falló (cuota): API error occurred: Status 402
-{"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Sucederá esta noche
-[IA] cohere falló (error): Cohere error 404: {"id":"7b777fed-bd98-4721-8790-c491296cdaf1","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Sucederá esta noche
+[movies] Candidatos encontrados: 38 | Límite: 1
+[IA] Probando proveedor gemini: BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/sucedera-esta-noche-el-nuevo-drama-romantico-de-nanni-moretti-2026-12-25-57819e.md
+[OK] Publicado: src/content/blog/bts-world-tour-arirang-en-yakarta-llega-a-los-cines-2026-12-25-f5fde0.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
