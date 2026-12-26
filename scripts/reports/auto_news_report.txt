@@ -1,5 +1,5 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-25T21:17:03.080997+00:00
+Fecha UTC: 2026-12-26T05:43:39.676683+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado noticia no apta para películas: La intensa escena que Julia Roberts odió rodar: "La ensayamos una vez y me pasé todo el tiempo llorando desconsoladamente"
@@ -13,14 +13,16 @@ Fecha UTC: 2026-12-25T21:17:03.080997+00:00
 [movies] Saltado noticia no apta para películas: Si 'El señor de los anillos' es tu tradición navideña, prueba con esta otra película de aventuras de Netflix que estuvo 6 años con un 100% en Rotten Tomatoes
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
 [movies] Candidatos encontrados: 28 | Límite: 1
-[IA] Probando proveedor mistral: Vaya tropa
+[IA] Probando proveedor openai: Angry Birds 3: La película
+[IA] openai falló (cuota): Error code: 429 - {'error': {'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'type': 'insufficient_quota', 'param': None, 'code': 'credit_balance_exhausted'}}
+[IA] Probando proveedor mistral: Angry Birds 3: La película
 [IA] mistral falló (cuota): API error occurred: Status 402
 {"object":"error","message":"You need a subscription to access this API.","type":"billing_no_api_budget_configured","param":null,"code":"2314","raw_status_code":402}
-[IA] Probando proveedor cohere: Vaya tropa
-[IA] cohere falló (error): Cohere error 404: {"id":"c0b88809-da3f-4723-b159-51e11c0f0f49","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
-[IA] Probando proveedor gemini: Vaya tropa
+[IA] Probando proveedor cohere: Angry Birds 3: La película
+[IA] cohere falló (error): Cohere error 404: {"id":"6b1c7796-1b24-4536-a940-57c6ce91d154","message":"model 'command-r' was removed on September 15, 2025. See https://docs.cohere.com/docs/models#command for a list of models you can use instead."}
+[IA] Probando proveedor gemini: Angry Birds 3: La película
 [IA] Artículo generado con gemini
-[OK] Publicado: src/content/blog/vaya-tropa-la-nueva-comedia-familiar-llega-al-cine-2026-12-25-b3184e.md
+[OK] Publicado: src/content/blog/angry-birds-3-la-pelicula-confirma-su-llegada-a-la-gran-pantalla-2026-12-26-8f5bb7.md
 [movies] Publicados: 1
 Total películas publicadas: 1
 === Fin Movies ===
