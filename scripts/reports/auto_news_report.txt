@@ -1,14 +1,15 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-27T15:17:06.181806+00:00
+Fecha UTC: 2026-12-27T20:36:33.905618+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+[movies] Saltado noticia no apta para películas: Han pasado ocho años desde que Macaulay Culkin tomó la mejor decisión de su vida: cambiarse de nombre
 [movies] Saltado noticia no apta para películas: La precuela oculta de 'Piratas del Caribe' que nunca llegó a España y resuelve el misterio del barco hundido de Jack Sparrow
 [movies] Saltado porque no es estreno 2026: Hace dos años, la tabla de 'Titanic' se subastó por una fortuna: superó al látigo de Indiana Jones, que se vendió por 525.000 dólares (2022)
 [movies] Saltado noticia no apta para películas: "Quiero 20 millones de dólares": así dejó escapar Jean-Claude Van Damme una de las mayores oportunidades de su carrera
-[movies] Saltado porque no es estreno 2026: La película de ciencia ficción que destrozó récords en 2023: su secuela ha conseguido cifras aún mayores (2023)
+[movies] Saltado noticia no apta para películas: La secuela espiritual de ‘Karate Kid’ que está en el top 1 en 35 países: una cinta de acción familiar con Chris Pratt
 [movies] Saltado porque no es estreno 2026: El restaurante extremeño que mejoró tras el paso de 'Pesadilla en la cocina', pero acabó cerrando sus puertas (2025)
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
-[movies] Candidatos encontrados: 33 | Límite: 1
+[movies] Candidatos encontrados: 29 | Límite: 1
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
