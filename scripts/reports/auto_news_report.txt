@@ -1,5 +1,5 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-26T23:37:45.545632+00:00
+Fecha UTC: 2026-12-27T05:33:12.277761+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
 [movies] Saltado noticia no apta para películas: La precuela oculta de 'Piratas del Caribe' que nunca llegó a España y resuelve el misterio del barco hundido de Jack Sparrow
@@ -11,9 +11,8 @@ Fecha UTC: 2026-12-26T23:37:45.545632+00:00
 [movies] Saltado noticia no apta para películas: 'El Señor de los Anillos': se hizo todo lo posible por ocultarlo, pero durante 2 segundos podemos ver a Arwen (Liv Tyler) luchando en la Batalla del Abismo de Helm
 [movies] Saltado noticia no apta para películas: La intensa escena que Julia Roberts odió rodar: "La ensayamos una vez y me pasé todo el tiempo llorando desconsoladamente"
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
+[movies] Saltado porque no es estreno 2026: El mexicano de Rota que intentó reflotar 'Pesadilla en la cocina', pero no pudo ser: un accidente doméstico obligó al dueño a vender (2023)
 [movies] Candidatos encontrados: 30 | Límite: 1
-[YouTube] No se encontró tráiler confiable para "Quiero 20 millones de dólares": así dejó escapar Jean-Claude Van Damme una de las mayores oportunidades de su carrera
-[movies] Saltado porque no tiene tráiler confiable: "Quiero 20 millones de dólares": así dejó escapar Jean-Claude Van Damme una de las mayores oportunidades de su carrera
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
