@@ -1,20 +1,29 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-28T06:07:29.121752+00:00
+Fecha UTC: 2026-12-28T18:56:19.334746+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
-[movies] Saltado noticia no apta para películas: La precuela oculta de 'Piratas del Caribe' que nunca llegó a España y resuelve el misterio del barco hundido de Jack Sparrow
-[movies] Saltado porque no es estreno 2026: Hace dos años, la tabla de 'Titanic' se subastó por una fortuna: superó al látigo de Indiana Jones, que se vendió por 525.000 dólares (2022)
+[movies] Saltado noticia no apta para películas: Tras el éxito de 'Perfectos desconocidos', el 1 de enero llega a los cines el 'spin-off' 'Perfectos conocidos', dirigido por Javier Fresser
+[movies] Saltado noticia no apta para películas: Hace más de 40 años, Clint Eastwood compró 800 hectáreas frente al Pacífico. Tras su muerte, el 85% sigue protegido
+[movies] Saltado porque no es estreno 2026: En menos de dos semanas se estrena la película "más difícil" de toda la carrera de Roberg Eggers: 'Licántropo', una versión de un monstruo clásico ampliamente elogiada (2027)
+[movies] Saltado porque no es estreno 2026: Belén Cuesta, antes de asentarse como actriz: "Javi Ambrossi me consiguió un trabajo de camarera en el bar en el que él estaba" (2024)
+[movies] Saltado porque no es estreno 2026: Tras 7 años alejada de la gran pantalla, Emma Watson (36 años) creará su propio instituto literario: "Prefiero llegar a menos personas de forma más profunda" (2019)
+[movies] Saltado porque no es estreno 2026: Denis Villeneuve sabe que ha inspirado a Los Javis y no puede estar más orgulloso: "Son extraordinarios" (2027)
+[movies] Saltado noticia no apta para películas: Han pasado ocho años desde que Macaulay Culkin tomó la mejor decisión de su vida: cambiarse de nombre
 [movies] Saltado porque no es estreno 2026: El restaurante extremeño que mejoró tras el paso de 'Pesadilla en la cocina', pero acabó cerrando sus puertas (2025)
 [movies] Saltado noticia no apta para películas: 'GH VIP 9' vivió una doble salvación: Así queda la lista de nominados para la expulsión del martes
-[movies] Candidatos encontrados: 34 | Límite: 1
-[YouTube] No se encontró tráiler confiable para El último fotograma de esta película te perseguirá en sueños: ni '1917' ni 'Salvar al soldado Ryan' me prepararon para el final de esta joya bélica de los 80
-[movies] Saltado porque no tiene tráiler confiable: El último fotograma de esta película te perseguirá en sueños: ni '1917' ni 'Salvar al soldado Ryan' me prepararon para el final de esta joya bélica de los 80
-[YouTube] No se encontró tráiler confiable para Esta película de acción solo recaudó 9,8 millones de dólares en cines, pero ha sido uno de los grandes éxitos del 2026: ha estado en el top 10 de varias plataformas
-[movies] Saltado porque no tiene tráiler confiable: Esta película de acción solo recaudó 9,8 millones de dólares en cines, pero ha sido uno de los grandes éxitos del 2026: ha estado en el top 10 de varias plataformas
-[YouTube] No se encontró tráiler confiable para Han pasado ocho años desde que Macaulay Culkin tomó la mejor decisión de su vida: cambiarse de nombre
-[movies] Saltado porque no tiene tráiler confiable: Han pasado ocho años desde que Macaulay Culkin tomó la mejor decisión de su vida: cambiarse de nombre
-[YouTube] No se encontró tráiler confiable para Tras el éxito de 'Perfectos desconocidos', el 1 de enero llega a los cines el 'spin-off' 'Perfectos conocidos', dirigido por Javier Fresser
-[movies] Saltado porque no tiene tráiler confiable: Tras el éxito de 'Perfectos desconocidos', el 1 de enero llega a los cines el 'spin-off' 'Perfectos conocidos', dirigido por Javier Fresser
+[movies] Candidatos encontrados: 37 | Límite: 1
+[YouTube] No se encontró tráiler confiable para 'GH VIP 9' desveló la llegada de tres nuevos famosos y anunció a dos concursantes salvados: Así queda la lista de nominados para la expulsión del martes
+[movies] Saltado porque no tiene tráiler confiable: 'GH VIP 9' desveló la llegada de tres nuevos famosos y anunció a dos concursantes salvados: Así queda la lista de nominados para la expulsión del martes
+[YouTube] No se encontró tráiler confiable para Aunque cada Navidad vuelvo religiosamente a 'Solo en casa' 1 y 2, hace tiempo que dejé de verlas con los mismos ojos
+[movies] Saltado porque no tiene tráiler confiable: Aunque cada Navidad vuelvo religiosamente a 'Solo en casa' 1 y 2, hace tiempo que dejé de verlas con los mismos ojos
+[YouTube] No se encontró tráiler confiable para Casi 100 millones en un solo día: 11 años después, 'Vengadores: Doomsday' y 'Jumanji' casi arrebatan el récord histórico del día de Navidad
+[movies] Saltado porque no tiene tráiler confiable: Casi 100 millones en un solo día: 11 años después, 'Vengadores: Doomsday' y 'Jumanji' casi arrebatan el récord histórico del día de Navidad
+[YouTube] No se encontró tráiler confiable para Después de más de 20 años de casados, Adam Sandler y su esposa Jackie interpretan a una pareja en una película: solo había ocurrido en 'Hotel Transilvania'
+[movies] Saltado porque no tiene tráiler confiable: Después de más de 20 años de casados, Adam Sandler y su esposa Jackie interpretan a una pareja en una película: solo había ocurrido en 'Hotel Transilvania'
+[YouTube] No se encontró tráiler confiable para Jonathan Decker, terapeuta, coloca esta película de los 90 como ejemplo de relaciones sanas: "no se trata de cambiar por la otra persona, se trata de crecer"
+[movies] Saltado porque no tiene tráiler confiable: Jonathan Decker, terapeuta, coloca esta película de los 90 como ejemplo de relaciones sanas: "no se trata de cambiar por la otra persona, se trata de crecer"
+[YouTube] No se encontró tráiler confiable para Ninguno fuimos los mismos tras ver esta película de culto: un viaje a todo tren de sólo hora y media
+[movies] Saltado porque no tiene tráiler confiable: Ninguno fuimos los mismos tras ver esta película de culto: un viaje a todo tren de sólo hora y media
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
