@@ -1,17 +1,34 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-30T06:06:36.357443+00:00
+Fecha UTC: 2026-12-30T16:24:50.155024+00:00
 [movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
+[movies] Saltado porque no es estreno 2026: Painter (2027)
+[movies] Saltado porque no es estreno 2026: Perfectos conocidos (2027)
+[movies] Saltado porque no es estreno 2026: Angry Birds 3: La película (2027)
+[movies] Saltado porque no es estreno 2026: Yo soy Rocky (2027)
+[movies] Saltado porque no es estreno 2026: Vaya tropa (2027)
+[movies] Saltado porque no es estreno 2026: Los diarios de la boticaria: El Tesoro de la Difunta Dama (2027)
+[movies] Saltado porque no es estreno 2026: Ghost Soldier (2027)
+[movies] Saltado porque no es estreno 2026: El Señor de los Anillos: La caza de Gollum (2027)
+[movies] Saltado porque no es estreno 2026: The Legend Of Zelda (2027)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
+[movies] Saltado porque no es estreno 2026: Dune: Parte tres (2027)
+[movies] Saltado porque no es estreno 2026: Licántropo (2027)
 [movies] Saltado porque no es estreno 2026: Tras el éxito de 'Perfectos desconocidos', el 1 de enero llega a los cines el 'spin-off' 'Perfectos conocidos', dirigido por Javier Fresser (2027)
+[movies] Saltado porque no es estreno 2026: "No hay niños malos, solo niños que no se han cruzado en mi camino": el cine español se estrena en 2027 con una comedia familiar, 'Vaya tropa' (2027)
+[movies] Saltado porque no es estreno 2026: Meryl Streep (77 años), sobre ser actriz: "Creo que nuestro trabajo es invadir lo ajeno, encarnar vidas que no son como las nuestras" (2027)
+[movies] Saltado porque no es estreno 2026: "No me hizo ni puñetera gracia": Pedro Almodóvar confiesa que nunca le ha gustado este tema de Joaquín Sabina (2027)
+[movies] Saltado noticia no apta para películas: “Dejad que el chico haga otra”: hace 53 años, este favor de Clint Eastwood marcó profundamente a este futuro gigante del cine
+[movies] Saltado noticia no apta para películas: El Doctor Muerte es más poderoso que Thanos con el Guantelete del Infinito, y en 'Vengadores: Doomsday' está la prueba
+[movies] Saltado porque no es estreno 2026: Francesca Eastwoood, hija de Clint Eastwood, comparte la última foto que tomó de su padre: "Poseía una presencia magnética que siempre te hacía sentir que todo iba a estar bien" (2027)
 [movies] Saltado porque no es estreno 2026: Más de 30 estrenos en Netflix en enero de 2027: este mes, el retorno de la ciencia ficción más ambiciosa y el último atraco del nuevo James Bond (2027)
 [movies] Saltado porque no es estreno 2026: Tristán Ulloa pasó 11 años apartado del cine y tuvo que "tirar de ahorros": "pensaba que ya no se iba a dar que me ofrecieran un personaje interesante" (2027)
 [movies] Saltado noticia no apta para películas: Christopher Lloyd, actor de 'Regreso al futuro', a sus 88 años: "Voy al gimnasio todos los días. Tomo las cosas como vienen y reflexiono"
-[movies] Saltado porque no es estreno 2026: Hace treinta años se estrenó una de las mejores películas de ciencia ficción y la mayor obra maestra del cine de viajes en el tiempo (2027)
-[movies] Saltado porque no es estreno 2026: Hace 10 años no dábamos un duro por su reinicio, pero la cuarta entrega de esta franquicia de aventuras ya es un hit del 2026 (2027)
-[movies] Saltado porque no es estreno 2026: Isabel Coixet amadrina una de las piezas más interesantes del año con el aval de Spike Lee: "Quería contar el dolor invisible de pertenecer y no pertenecer" (2027)
-[movies] Saltado noticia no apta para películas: Morgan, la hija menor de Clint Eastwood: "Siempre me dijeron que era un 'padre mayor', pero para mí tenía tanta vitalidad como cualquier otra persona"
 [movies] Saltado porque no es estreno 2026: El restaurante extremeño que mejoró tras el paso de 'Pesadilla en la cocina', pero acabó cerrando sus puertas (2025)
-[movies] Candidatos encontrados: 30 | Límite: 1
+[movies] Candidatos encontrados: 20 | Límite: 1
+[YouTube] No se encontró tráiler confiable para 'GH VIP 9' vivió una ajustadísima expulsión y sorprendió con unas nominaciones al azar: Esta es la nueva lista de nominados
+[movies] Saltado porque no tiene tráiler confiable: 'GH VIP 9' vivió una ajustadísima expulsión y sorprendió con unas nominaciones al azar: Esta es la nueva lista de nominados
+[YouTube] No se encontró tráiler confiable para Hace treinta años se estrenó una de las mejores películas de ciencia ficción y la mayor obra maestra del cine de viajes en el tiempo
+[movies] Saltado porque no tiene tráiler confiable: Hace treinta años se estrenó una de las mejores películas de ciencia ficción y la mayor obra maestra del cine de viajes en el tiempo
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
