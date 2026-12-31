@@ -1,29 +1,25 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-30T22:01:00.649650+00:00
-[movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (None)
-[movies] Saltado porque no es estreno 2026: Painter (2027)
-[movies] Saltado porque no es estreno 2026: Perfectos conocidos (2027)
-[movies] Saltado porque no es estreno 2026: Angry Birds 3: La película (2027)
-[movies] Saltado porque no es estreno 2026: Yo soy Rocky (2027)
-[movies] Saltado porque no es estreno 2026: Vaya tropa (2027)
-[movies] Saltado porque no es estreno 2026: Los diarios de la boticaria: El Tesoro de la Difunta Dama (2027)
-[movies] Saltado porque no es estreno 2026: Ghost Soldier (2027)
-[movies] Saltado porque no es estreno 2026: El Señor de los Anillos: La caza de Gollum (2027)
-[movies] Saltado porque no es estreno 2026: The Legend Of Zelda (2027)
+Fecha UTC: 2026-12-31T06:05:56.592639+00:00
+[movies] Saltado porque no es estreno 2026: Perfectos conocidos (None)
 [movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
-[movies] Saltado porque no es estreno 2026: Dune: Parte tres (2027)
-[movies] Saltado porque no es estreno 2026: Licántropo (2027)
 [movies] Saltado porque no es estreno 2026: Tras el éxito de 'Perfectos desconocidos', el 1 de enero llega a los cines el 'spin-off' 'Perfectos conocidos', dirigido por Javier Fresser (2027)
-[movies] Saltado porque no es estreno 2026: Francesca Eastwoood, hija de Clint Eastwood, comparte la última foto que tomó de su padre: "Poseía una presencia magnética que siempre te hacía sentir que todo iba a estar bien" (2027)
-[movies] Saltado porque no es estreno 2026: Más de 30 estrenos en Netflix en enero de 2027: este mes, el retorno de la ciencia ficción más ambiciosa y el último atraco del nuevo James Bond (2027)
-[movies] Saltado noticia no apta para películas: Tristán Ulloa pasó 11 años apartado del cine y tuvo que "tirar de ahorros": "pensaba que ya no se iba a dar que me ofrecieran un personaje interesante"
-[movies] Saltado noticia no apta para películas: Christopher Lloyd, actor de 'Regreso al futuro', a sus 88 años: "Voy al gimnasio todos los días. Tomo las cosas como vienen y reflexiono"
-[movies] Saltado porque no es estreno 2026: Hace treinta años se estrenó una de las mejores películas de ciencia ficción y la mayor obra maestra del cine de viajes en el tiempo (2027)
-[movies] Saltado porque no es estreno 2026: Hace 10 años no dábamos un duro por su reinicio, pero la cuarta entrega de esta franquicia de aventuras ya es un hit del 2026 (2027)
-[movies] Saltado porque no es estreno 2026: Isabel Coixet amadrina una de las piezas más interesantes del año con el aval de Spike Lee: "Quería contar el dolor invisible de pertenecer y no pertenecer" (2027)
-[movies] Saltado porque no es estreno 2026: Morgan, la hija menor de Clint Eastwood: "Siempre me dijeron que era un 'padre mayor', pero para mí tenía tanta vitalidad como cualquier otra persona" (2027)
+[movies] Saltado porque no es estreno 2026: En 2009, Hugh Jackman viajó a Etiopía y conoció a Dukale: fundó una ONG de café y ahora Dukale tiene tierras, un pequeño negocio y sus hijos van a la universidad (2015)
+[movies] Saltado noticia no apta para películas: "Una película de las que te hace pensar después de verla": El nuevo 'thriller' español ha dominado el top 10 de Netflix global durante semanas
+[movies] Saltado porque no es estreno 2026: Inmovilizada por una lesión de tobillo, se compró una máquina de escribir. Publicó una sola novela, ganó el Pulitzer y dio pie a uno de los mayores clásicos del cine (2027)
+[movies] Saltado porque no es estreno 2026: "No hay niños malos, solo niños que no se han cruzado en mi camino": el cine español se estrena en 2027 con una comedia familiar, 'Vaya tropa' (2027)
+[movies] Saltado porque no es estreno 2026: Meryl Streep (77 años), sobre ser actriz: "Creo que nuestro trabajo es invadir lo ajeno, encarnar vidas que no son como las nuestras" (2023)
+[movies] Saltado porque no es estreno 2026: “Dejad que el chico haga otra”: hace 53 años, este favor de Clint Eastwood marcó profundamente a este futuro gigante del cine (2027)
+[movies] Saltado noticia no apta para películas: El Doctor Muerte es más poderoso que Thanos con el Guantelete del Infinito, y en 'Vengadores: Doomsday' está la prueba
 [movies] Saltado porque no es estreno 2026: El restaurante extremeño que mejoró tras el paso de 'Pesadilla en la cocina', pero acabó cerrando sus puertas (2025)
-[movies] Candidatos encontrados: 19 | Límite: 1
+[movies] Candidatos encontrados: 33 | Límite: 1
+[YouTube] No se encontró tráiler confiable para "No me hizo ni puñetera gracia": Pedro Almodóvar confiesa que nunca le ha gustado este tema de Joaquín Sabina
+[movies] Saltado porque no tiene tráiler confiable: "No me hizo ni puñetera gracia": Pedro Almodóvar confiesa que nunca le ha gustado este tema de Joaquín Sabina
+[YouTube] No se encontró tráiler confiable para 'Ink', de Danny Boyle, cuando el sensacionalismo prendió la mecha: "Este es el comienzo del 'clickbait"
+[movies] Saltado porque no tiene tráiler confiable: 'Ink', de Danny Boyle, cuando el sensacionalismo prendió la mecha: "Este es el comienzo del 'clickbait"
+[YouTube] No se encontró tráiler confiable para Con 8 años, y antes de ser Harry Potter, a Daniel Radcliffe le hicieron un diagnóstico que cambio su vida: “Me iba mal en el colegio y tenía poca autoestima”
+[movies] Saltado porque no tiene tráiler confiable: Con 8 años, y antes de ser Harry Potter, a Daniel Radcliffe le hicieron un diagnóstico que cambio su vida: “Me iba mal en el colegio y tenía poca autoestima”
+[YouTube] No se encontró tráiler confiable para Francesca Eastwoood, hija de Clint Eastwood, comparte la última foto que tomó de su padre: "Poseía una presencia magnética que siempre te hacía sentir que todo iba a estar bien"
+[movies] Saltado porque no tiene tráiler confiable: Francesca Eastwoood, hija de Clint Eastwood, comparte la última foto que tomó de su padre: "Poseía una presencia magnética que siempre te hacía sentir que todo iba a estar bien"
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
