@@ -1,24 +1,26 @@
 === TELELATINO Movies ===
-Fecha UTC: 2026-12-31T16:20:09.457128+00:00
-[movies] Saltado porque no es estreno 2026: Perfectos conocidos (None)
-[movies] Saltado porque no es estreno 2026: Vengadores: Doomsday (None)
-[movies] Saltado noticia no apta para películas: Hayao Miyazaki, director: "deseo un buen futuro a un bebé porque no puedo decirle que no debería haber venido a esta vida"
+Fecha UTC: 2027-01-01T01:21:47.914415+00:00
+[movies] Saltado porque no es estreno 2026: Bernie (2027)
+[movies] Saltado porque no es estreno 2026: La acompañante (2027)
+[movies] Saltado porque no es estreno 2026: Ballerina (2027)
+[movies] Saltado porque no es estreno 2026: Angry Birds 3: La película (2027)
+[movies] Saltado porque no es estreno 2026: Perfectos conocidos (2027)
+[movies] Saltado porque no es estreno 2026: Vaya tropa (2027)
+[movies] Saltado porque no es estreno 2026: Ink. El escándalo es noticia (2027)
+[movies] Saltado porque no es estreno 2026: Cobarde (2027)
+[movies] Saltado porque no es estreno 2026: Noviembre 1963 (2027)
+[movies] Saltado porque no es estreno 2026: Pinocho desatado (2027)
+[movies] Saltado porque no es estreno 2026: El mar (2027)
+[movies] Saltado porque no es estreno 2026: As augas (2027)
+[movies] Saltado porque no es estreno 2026: Painter (None)
+[movies] Saltado porque no es estreno 2026: En 2006 aceptó 750.000 dólares para salir en una película ganadora del Oscar. Años más tarde, gracias a una denuncia, acabó ganando 17,5 millones (2006)
 [movies] Saltado porque no es estreno 2026: En 2009, Hugh Jackman viajó a Etiopía y conoció a Dukale: fundó una ONG de café y ahora Dukale tiene tierras, un pequeño negocio y sus hijos van a la universidad (2015)
 [movies] Saltado noticia no apta para películas: "Una película de las que te hace pensar después de verla": El nuevo 'thriller' español ha dominado el top 10 de Netflix global durante semanas
-[movies] Saltado noticia no apta para películas: Inmovilizada por una lesión de tobillo, se compró una máquina de escribir. Publicó una sola novela, ganó el Pulitzer y dio pie a uno de los mayores clásicos del cine
-[movies] Saltado porque no es estreno 2026: "No hay niños malos, solo niños que no se han cruzado en mi camino": el cine español se estrena en 2027 con una comedia familiar, 'Vaya tropa' (2027)
 [movies] Saltado porque no es estreno 2026: El restaurante extremeño que mejoró tras el paso de 'Pesadilla en la cocina', pero acabó cerrando sus puertas (2025)
-[movies] Candidatos encontrados: 37 | Límite: 1
-[YouTube] No se encontró tráiler confiable para El detalle de 'Obsession' en el que no me había fijado y que hace que la película sea aún más terrorífica
-[movies] Saltado porque no tiene tráiler confiable: El detalle de 'Obsession' en el que no me había fijado y que hace que la película sea aún más terrorífica
-[YouTube] No se encontró tráiler confiable para Fue una de las actrices más populares de la televisión de los 80, pero antes había trabajado en el Ejército de Estados Unidos
-[movies] Saltado porque no tiene tráiler confiable: Fue una de las actrices más populares de la televisión de los 80, pero antes había trabajado en el Ejército de Estados Unidos
-[YouTube] No se encontró tráiler confiable para Hay dos escenas en 'Vengadores: Doomsday' que parecen salidas de otra película. De una buena, concretamente
-[movies] Saltado porque no tiene tráiler confiable: Hay dos escenas en 'Vengadores: Doomsday' que parecen salidas de otra película. De una buena, concretamente
-[YouTube] No se encontró tráiler confiable para Luana Williams (59), hija adoptiva de Jane Fonda que se crió con las Panteras Negras: ahora trabaja con refugiados
-[movies] Saltado porque no tiene tráiler confiable: Luana Williams (59), hija adoptiva de Jane Fonda que se crió con las Panteras Negras: ahora trabaja con refugiados
-[YouTube] No se encontró tráiler confiable para Sigourney Weaver pidió morir en esta famosa saga de ciencia ficción para no tener que hacer la secuela: "fue la razón por la que morí en la película de Fincher"
-[movies] Saltado porque no tiene tráiler confiable: Sigourney Weaver pidió morir en esta famosa saga de ciencia ficción para no tener que hacer la secuela: "fue la razón por la que morí en la película de Fincher"
-[movies] Publicados: 0
-Total películas publicadas: 0
+[movies] Candidatos encontrados: 30 | Límite: 1
+[IA] Probando proveedor gemini: Culpa nuestra: Londres
+[IA] Artículo generado con gemini
+[OK] Publicado: src/content/blog/culpa-nuestra-londres-todo-sobre-la-nueva-pelicula-2027-01-01-d376fe.md
+[movies] Publicados: 1
+Total películas publicadas: 1
 === Fin Movies ===
