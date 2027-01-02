@@ -1,5 +1,5 @@
 === TELELATINO Movies ===
-Fecha UTC: 2027-01-01T22:12:59.460595+00:00
+Fecha UTC: 2027-01-02T05:56:46.397476+00:00
 [movies] Saltado porque no es estreno 2026: Bernie (2027)
 [movies] Saltado porque no es estreno 2026: La acompañante (2027)
 [movies] Saltado porque no es estreno 2026: Ballerina (2027)
@@ -13,6 +13,17 @@ Fecha UTC: 2027-01-01T22:12:59.460595+00:00
 [movies] Saltado porque no es estreno 2026: As augas (2027)
 [movies] Saltado porque no es estreno 2026: Noviembre 1963 (2027)
 [movies] Saltado porque no es estreno 2026: Painter (None)
+[movies] Saltado porque no es estreno 2026: Avengers: Secret Wars (2027)
+[movies] Saltado porque no es estreno 2026: Yo soy Rocky (2027)
+[movies] Saltado porque no es estreno 2026: Ghost Soldier (2027)
+[movies] Saltado porque no es estreno 2026: Los diarios de la boticaria: El Tesoro de la Difunta Dama (2027)
+[movies] Saltado porque no es estreno 2026: Licántropo (2027)
+[movies] Saltado porque no es estreno 2026: El Señor de los Anillos: La caza de Gollum (2027)
+[movies] Saltado porque no es estreno 2026: The Legend Of Zelda (2027)
+[movies] Saltado porque no es estreno 2026: Entrega al límite (2027)
+[movies] Saltado porque no es estreno 2026: Culpa nuestra: Londres (2027)
+[movies] Saltado porque no es estreno 2026: Jumanji: Mundo abierto (2027)
+[movies] Saltado porque no es estreno 2026: Dune: Parte tres (2027)
 [movies] Saltado porque no es estreno 2026: Estas son las películas más esperadas del 2027: llevamos esperando alguna de ellas casi 40 años (2027)
 [movies] Saltado porque no es estreno 2026: El rodaje en el que Meryl Streep casi pierde la vida: "Pensé que si moría, mi marido vendría al plató con un machete" (2027)
 [movies] Saltado porque no es estreno 2026: Jonathan Decker, terapeuta, zanja el debate de 'Obsession': "Los chicos buenos no son buenos hombres, y hay una gran diferencia" (2027)
@@ -21,7 +32,7 @@ Fecha UTC: 2027-01-01T22:12:59.460595+00:00
 [movies] Saltado porque no es estreno 2026: En 2006 aceptó 750.000 dólares para salir en una película ganadora del Oscar. Años más tarde, gracias a una denuncia, acabó ganando 17,5 millones (2006)
 [movies] Saltado noticia no apta para películas: Las mejores películas de 2026, según SensaCine
 [movies] Saltado porque no es estreno 2026: El restaurante extremeño que mejoró tras el paso de 'Pesadilla en la cocina', pero acabó cerrando sus puertas (2025)
-[movies] Candidatos encontrados: 27 | Límite: 1
+[movies] Candidatos encontrados: 16 | Límite: 1
 [movies] Publicados: 0
 Total películas publicadas: 0
 === Fin Movies ===
